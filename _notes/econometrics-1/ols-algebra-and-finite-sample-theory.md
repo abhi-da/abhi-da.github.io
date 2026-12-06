@@ -1,11 +1,10 @@
 layout: single
-title: "Note 1 OLS Algebra and Finite Sample Theory
-"
+title: "Note 1 OLS Algebra and Finite Sample Theory"
 date: 2026-12-06
 subject: "Econometrics I"
 toc: true
 wide: true
-order: 5
+order: 1
 ---
 <style>
   /* Override theme container limits for screen view */

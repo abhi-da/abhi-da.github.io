@@ -74,9 +74,8 @@ order: 5
 
 **Endogenous Technological Change**
 
-*Lecture Notes, Macroeconomics I*
+*Notes, Macroeconomics I*
 
-*Math is written in TeX between `$...$` (inline) and `$$...$$` (display) and renders in any MathJax-enabled viewer; the script tags above load MathJax when the file is opened as HTML-enabled Markdown.*
 
 ---
 
@@ -468,7 +467,13 @@ In equilibrium $aL=N\eta$ (Section 7), so $a$ grows at $\gamma$ on the balanced
 
 **Conclusion**.
 
-By (8.6) $z^*$ is an *unstable* steady state of a one-dimensional system. If $z_0>z^*$, then $\dot z>0$ by (8.4) and $z$ grows without bound; once $z>(1-\alpha^2)\Phi$, (8.1) would require $\dot N<0$, which is impossible (a patent cannot be un-invented), i.e. consumption would exceed the resources available: infeasible. If $z_0<z^*$, then $\dot z<0$ and $z\to0$: consumption falls relative to wealth $N\eta$ and wealth accumulates faster than $\lambda^{-1}$ decays, violating the transversality condition (6.8). The only feasible path has $z_0=z^*$, so $C/N=z^*$ at all times and, by (8.1) and (8.5), $$\frac{\dot N}N=\frac{(1-\alpha^2)\Phi-z^*}\eta=\gamma.$$ So $N$, $C$, $Y=\Phi N$ all grow at the same rate $\gamma$; $X$ per variety (3.6) is constant. **There is no transition**: the economy is on its balanced growth path from the first instant (N is the state variable, but $C/N$ jumps to $z^*$). Positivity $z^*>0$ is assumption A12; a sufficient condition is $\theta\ge\alpha/(1+\alpha)$, because $\eta\gamma=\frac{\alpha(1-\alpha)\Phi-\eta\rho}\theta<\frac{\alpha(1-\alpha)\Phi}\theta\le(1-\alpha^2)\Phi$.
+By (8.6) $z^*$ is an *unstable* steady state of a one-dimensional system. If $z_0 \gt z^*$, then $\dot{z} \gt 0$ by (8.4) and $z$ grows without bound; once $z \gt (1-\alpha^2)\Phi$, (8.1) would require $\dot{N} \lt 0$, which is impossible (a patent cannot be un-invented), i.e. consumption would exceed the resources available: infeasible. If $z_0 \lt z^*$, then $\dot{z} \lt 0$ and $z \to 0$: consumption falls relative to wealth $N\eta$ and wealth accumulates faster than $\lambda^{-1}$ decays, violating the transversality condition (6.8). The only feasible path has $z_0 = z^*$, so $C/N = z^*$ at all times and, by (8.1) and (8.5),
+
+$$
+\frac{\dot{N}}{N} = \frac{(1-\alpha^2)\Phi - z^*}{\eta} = \gamma.
+$$
+
+So $N$, $C$, $Y = \Phi N$ all grow at the same rate $\gamma$; $X$ per variety (3.6) is constant. **There is no transition**: the economy is on its balanced growth path from the first instant ($N$ is the state variable, but $C/N$ jumps to $z^*$). Positivity $z^* \gt 0$ is assumption A12; a sufficient condition is $\theta \ge \alpha/(1+\alpha)$, because $\eta\gamma = \frac{\alpha(1-\alpha)\Phi - \eta\rho}{\theta} \lt \frac{\alpha(1-\alpha)\Phi}{\theta} \le (1-\alpha^2)\Phi$.By (8.6) $z^*$ is an *unstable* steady state of a one-dimensional system. If $z_0>z^*$, then $\dot z>0$ by (8.4) and $z$ grows without bound; once $z>(1-\alpha^2)\Phi$, (8.1) would require $\dot N<0$, which is impossible (a patent cannot be un-invented), i.e. consumption would exceed the resources available: infeasible. If $z_0<z^*$, then $\dot z<0$ and $z\to0$: consumption falls relative to wealth $N\eta$ and wealth accumulates faster than $\lambda^{-1}$ decays, violating the transversality condition (6.8). The only feasible path has $z_0=z^*$, so $C/N=z^*$ at all times and, by (8.1) and (8.5), $$\frac{\dot N}N=\frac{(1-\alpha^2)\Phi-z^*}\eta=\gamma.$$ So $N$, $C$, $Y=\Phi N$ all grow at the same rate $\gamma$; $X$ per variety (3.6) is constant. **There is no transition**: the economy is on its balanced growth path from the first instant (N is the state variable, but $C/N$ jumps to $z^*$). Positivity $z^*>0$ is assumption A12; a sufficient condition is $\theta\ge\alpha/(1+\alpha)$, because $\eta\gamma=\frac{\alpha(1-\alpha)\Phi-\eta\rho}\theta<\frac{\alpha(1-\alpha)\Phi}\theta\le(1-\alpha^2)\Phi$.
 
 > **Intuition.** In Solow the return to capital falls as capital accumulates, which makes the economy converge slowly. Here the return to inventing, $\pi/\eta$, is constant, whatever $N$ is, so the economy has no reason to speed up or slow down: it grows at rate $\gamma$ immediately.
 
