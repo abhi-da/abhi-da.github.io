@@ -1,4 +1,13 @@
-# Collecting Data
+---
+layout: single
+title: "Collecting Data"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 4
+---
+
 Research methodology notes
 
 **Contents**

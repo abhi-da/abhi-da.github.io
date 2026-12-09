@@ -1,4 +1,13 @@
-# Structure of a Thesis
+---
+layout: single
+title: "Structure of a Thesis"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 17
+---
+
 Research methodology notes
 
 **Contents**

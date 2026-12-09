@@ -1,4 +1,13 @@
-# Conference and Seminar Presentations
+---
+layout: single
+title: "Conference and Seminar Presentations"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 18
+---
+
 Research methodology notes
 
 **Contents**

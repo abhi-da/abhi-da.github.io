@@ -1,4 +1,13 @@
-# Planning the Research
+---
+layout: single
+title: "Planning the Research"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 2
+---
+
 Research methodology notes
 
 **Contents**

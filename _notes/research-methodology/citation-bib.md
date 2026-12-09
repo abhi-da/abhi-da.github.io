@@ -1,4 +1,13 @@
-# Citation, Reference and Bibliography
+---
+layout: single
+title: "Citation, Reference and Bibliography"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 16
+---
+
 Research methodology notes
 
 **Contents**

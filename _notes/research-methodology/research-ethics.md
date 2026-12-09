@@ -1,4 +1,13 @@
-# Research Ethics
+---
+layout: single
+title: "Research Ethics"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 15
+---
+
 Research methodology notes: design, integrity, digital technologies and governance
 
 **Contents**

@@ -1,4 +1,13 @@
-# Analysis of Variance (ANOVA)
+---
+layout: single
+title: "Analysis of Variance (ANOVA)"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 12
+---
+
 Research methodology notes
 
 **Contents**

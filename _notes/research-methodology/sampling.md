@@ -1,4 +1,13 @@
-# Sampling
+---
+layout: single
+title: "Sampling"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 5
+---
+
 Research methodology notes
 
 **Contents**

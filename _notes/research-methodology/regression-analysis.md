@@ -1,4 +1,13 @@
-# Regression Analysis
+---
+layout: single
+title: "Regression Analysis"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 13
+---
+
 Research methodology notes: framing and interpreting a regression equation
 
 **Contents**

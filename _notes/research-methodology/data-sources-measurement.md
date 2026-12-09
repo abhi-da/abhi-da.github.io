@@ -1,4 +1,13 @@
-# Data Sources, Measurement and Scaling
+---
+layout: single
+title: "Data Sources, Measurement and Scaling"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 3
+---
+
 Research methodology notes
 
 **Contents**

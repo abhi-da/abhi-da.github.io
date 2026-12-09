@@ -1,4 +1,13 @@
-# Classical Parametric Tests
+---
+layout: single
+title: "Classical Parametric Tests"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 9
+---
+
 Research methodology notes: tests for means, proportions, variances and correlations
 
 **Contents**

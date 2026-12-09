@@ -1,4 +1,13 @@
-# Foundations of Research
+---
+layout: single
+title: "Foundations of Research"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 1
+---
+
 Research methodology notes
 
 **Contents**

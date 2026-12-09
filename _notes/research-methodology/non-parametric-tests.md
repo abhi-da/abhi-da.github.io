@@ -1,4 +1,13 @@
-# Non-Parametric Tests
+---
+layout: single
+title: "Non-Parametric Tests"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 10
+---
+
 Research methodology notes: rank-based alternatives to the $t$-test, ANOVA and Pearson correlation
 
 **Contents**

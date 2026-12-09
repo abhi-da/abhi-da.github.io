@@ -1,4 +1,13 @@
-# Factor Analysis
+---
+layout: single
+title: "Factor Analysis"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 14
+---
+
 Research methodology notes
 
 **Contents**

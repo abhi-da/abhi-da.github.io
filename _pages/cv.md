@@ -87,7 +87,7 @@ Served as Teaching Assistant for the course Mathematics for Economist, Microecon
 
 - **Programming:** Python
 - **Typesetting:** LaTeX
-- **Software:** Stata, *(if applicable)*
+- **Software:** Stata
 - **Languages:** English, Hindi
 
 ---

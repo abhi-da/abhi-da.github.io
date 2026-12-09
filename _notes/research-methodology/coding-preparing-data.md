@@ -1,4 +1,13 @@
-# Coding and Preparing Data
+---
+layout: single
+title: "Coding and Preparing Data"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 6
+---
+
 Research methodology notes
 
 **Contents**

@@ -1,4 +1,13 @@
-# The Chi-Square Test
+---
+layout: single
+title: "The Chi-Square Test"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 11
+---
+
 Research methodology notes
 
 **Contents**

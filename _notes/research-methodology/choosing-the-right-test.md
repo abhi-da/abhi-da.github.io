@@ -1,4 +1,13 @@
-# Choosing the Right Test
+---
+layout: single
+title: "Choosing the Right Test"
+date: 2026-12-09
+subject: "Research Methodology"
+toc: true
+wide: true
+order: 8
+---
+
 Research methodology notes: a decision guide to the statistical tests
 
 **Contents**
