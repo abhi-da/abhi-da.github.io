@@ -1,3 +1,4 @@
+---
 layout: single
 title: "Note 6 The Generalised Regression Model GLS and Clustered Errors"
 date: 2026-12-06

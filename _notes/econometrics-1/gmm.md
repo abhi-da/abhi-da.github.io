@@ -1,3 +1,4 @@
+---
 layout: single
 title: "Note 5 Generalised Method of Moments"
 date: 2026-12-06

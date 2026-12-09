@@ -1,3 +1,4 @@
+---
 layout: single
 title: "Note 7 Fixed Effects the Chow Test Logit and Probit"
 date: 2026-12-06

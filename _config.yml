@@ -104,7 +104,7 @@ author:
   avatar           : "/assets/images/bio.jpg"
   bio              : "I just exist"
   location         : "Mumbai"
-  employer         : "Indira Gandhi Institute </br> of Development Research"
+  employer         : "Indira Gandhi Institute <br /> of Development Research"
   email            : "abhijeet.m@igidr.ac.in"
   uri              : 
   home             : "https://abhi-da.github.io/"
@@ -118,7 +118,7 @@ author:
   gitlab           :
   google_plus      :
   keybase          :
-  instagram        : "g_._o._d?igsh=MXRvZmF3ZmM2N2dnNw=="
+  instagram        : "g_._o._d"
   lastfm           : "thisiseren"
   links:
     - label: "MusicBrainz"
@@ -148,32 +148,6 @@ author:
 include:
   - .htaccess
   - _pages
-exclude:
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - vendor
-  - .asset-cache
-  - .bundle
-  - .jekyll-assets-cache
-  - .sass-cache
-  - assets/js/plugins
-  - assets/js/_main.js
-  - assets/js/vendor
-  - Capfile
-  - CHANGELOG
-  - config
-  - Gemfile
-  - Gruntfile.js
-  - gulpfile.js
-  - LICENSE
-  - log
-  - node_modules
-  - package.json
-  - Rakefile
-  - README
-  - tmp
-  - /docs # ignore Minimal Mistakes /docs
-  - /test # ignore Minimal Mistakes /test
 keep_files:
   - .git
   - .svn
@@ -214,22 +188,6 @@ paginate_path: /page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
-# Plugins (previously gems:)
-plugins:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
-
-# mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
-
 
 # Archives
 #  Type
@@ -266,21 +224,6 @@ compress_html:
   clippings: all
   ignore:
     envs: development
-
-
-# Defaults
-defaults:
-  # _posts
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: false
-      comments: false
-      share: false
-      related: false
 
 
 # Collections
@@ -336,10 +279,22 @@ defaults:
     values:
       layout: single-code
       author_profile: true
+  # _posts
+  # (these were previously in a second, duplicate `defaults:` key that YAML
+  # silently discarded; author_profile is left off to keep posts looking as
+  # they do today -- set it to true to show the sidebar on posts)
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      read_time: false
+      comments: false
+      share: false
+      related: false
 
 
-
-
+# Plugins (must match the Gemfile)
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
@@ -349,14 +304,41 @@ plugins:
   - jekyll-scholar
   - jekyll-archives
 
+
+# Files and folders that should NOT be published
 exclude:
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - .asset-cache
+  - .bundle
+  - .jekyll-assets-cache
+  - .sass-cache
   - .claude
   - .codex
   - .agents
+  - .sample
+  - assets/js/plugins
+  - assets/js/_main.js
+  - assets/js/vendor
+  - build
+  - scripts
+  - templates
+  - banner.js
+  - run.sh
+  - staticman.yml
+  - Capfile
+  - CHANGELOG
+  - config
   - Gemfile
   - Gemfile.lock
+  - Gruntfile.js
+  - gulpfile.js
+  - log
+  - node_modules
+  - package.json
+  - Rakefile
+  - README.md
+  - tmp
   - vendor
-  - .sample
-
-
-
+  - /docs
+  - /test

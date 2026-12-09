@@ -1,3 +1,4 @@
+---
 layout: single
 title: "Note 2 Large Sample Theory for OLS"
 date: 2026-12-06

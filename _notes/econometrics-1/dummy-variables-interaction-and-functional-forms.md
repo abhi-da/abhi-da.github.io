@@ -1,3 +1,4 @@
+---
 layout: single
 title: "Note 3 Dummy Variables Interactions and Functional Form"
 date: 2026-12-06

@@ -3,24 +3,23 @@ main:
   - title: "Publications"
     url: /publications/
 
+  - title: "Thesis"
+    url: /thesis/
+
   - title: "Talks"
     url: /talks/
 
   - title: "Teaching"
     url: /teaching/
 
+  - title: "Notes"
+    url: /notes/
+
+  - title: "Blog"
+    url: /blog/
+
   - title: "CV"
     url: /cv/
 
   - title: "Contact"
     url: /contact/
-
-  - title: "Thesis"
-    url: /thesis/
-    
-  - title: "Notes"
-    url: /notes/
-    
-    
-  - title: "Blogs"
-    url: /blog/

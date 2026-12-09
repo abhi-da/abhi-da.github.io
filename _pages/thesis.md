@@ -62,5 +62,5 @@ Numerical simulations show that homophily naturally generates clusters of like-m
 
 - **Chapter 1:** Ongoing research
 - **Chapter 2:** Ongoing research
-- **Chapter 3:** Work in Porgress
+- **Chapter 3:** Work in Progress
 - **Chapter 4:** Ongoing research

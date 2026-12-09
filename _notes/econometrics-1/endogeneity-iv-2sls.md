@@ -1,3 +1,4 @@
+---
 layout: single
 title: "Note 4 Endogeneity Instrumental Variables and 2SLS"
 date: 2026-12-06

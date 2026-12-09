@@ -3,8 +3,8 @@
 # preview your site with an up-to-date CV PDF.
 #
 # Usage:
-#   ./build.sh          -> rebuilds cv.pdf, then starts a local preview server
-#   ./build.sh --build  -> rebuilds cv.pdf, then does a one-time site build (no server)
+#   ./run.sh            -> rebuilds cv.pdf, then starts a local preview server
+#   ./run.sh --build    -> rebuilds cv.pdf, then does a one-time site build (no server)
 
 set -e
 
