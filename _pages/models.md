@@ -8,19 +8,6 @@ excerpt: "Move the sliders and watch the Solow and overlapping-generations model
 
 These two explorers go with my [Macroeconomics I notes]({{ '/notes/' | relative_url }}). Move a slider and the diagram, the steady state and the efficiency verdict update at once. Everything runs in your browser.
 
-<style>
-.mdl { border:1px solid #d0d0d0; border-radius:8px; padding:1rem; margin:1.2rem 0 2rem; }
-.mdl h3 { margin-top:0; }
-.mdl-grid { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:1rem; align-items:start; }
-@media (max-width:800px){ .mdl-grid { grid-template-columns:1fr; } }
-.mdl canvas { width:100%; height:340px; display:block; background:#fff; border:1px solid #e6e6e6; border-radius:4px; }
-.mdl label { display:block; font-size:.85em; margin-top:.5rem; }
-.mdl input[type=range] { width:100%; }
-.mdl .out { font-size:.9em; line-height:1.6; margin-top:.8rem; padding:.6rem; background:#f6f6f6; border-radius:4px; }
-.mdl .ok { color:#0072B2; font-weight:bold; }
-.mdl .bad { color:#D55E00; font-weight:bold; }
-</style>
-
 ## Solow: where does capital settle?
 
 <div class="mdl" id="solow">

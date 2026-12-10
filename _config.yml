@@ -19,7 +19,7 @@ locale                   : "en-US"
 title                    : "Abhijeet"
 title_separator          : "-"
 name                     : "Abhijeet Mishra"
-description              : "Abhijeet's Homepage"
+description              : "Abhijeet Mishra, economics PhD student at IGIDR. Research on networks, game theory and public goods, with study notes and interactive models."
 url                      : https://abhi-da.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -82,7 +82,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : # Open Graph/Twitter default site image
+og_image                 : "/assets/images/bio.jpg"
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -102,7 +102,7 @@ analytics:
 author:
   name             : "Abhijeet Mishra"
   avatar           : "/assets/images/bio.jpg"
-  bio              : "I just exist"
+  bio              : "PhD student in economics. Networks, games and clean proofs."
   location         : "Mumbai"
   employer         : "Indira Gandhi Institute <br /> of Development Research"
   email            : "abhijeet.m@igidr.ac.in"
