@@ -18,6 +18,16 @@ layout: default
   {% include sidebar.html %}
 
   <div class="archive">
+    <header class="cv-head">
+      <h1 id="page-title" class="page__title">{{ page.cv_name | default: page.title }}</h1>
+      {% if page.cv_tagline %}<p class="cv-tagline">{{ page.cv_tagline }}</p>{% endif %}
+      <p class="muted cv-meta">
+        {% if page.cv_email %}<a href="mailto:{{ page.cv_email }}">{{ page.cv_email }}</a>{% endif %}
+        {% if page.cv_location %} &middot; {{ page.cv_location }}{% endif %}
+        {% if page.cv_website %} &middot; {{ page.cv_website }}{% endif %}
+      </p>
+      <div class="btn-row"><a class="primary" href="{{ '/assets/cv.pdf' | relative_url }}" download><i class="fas fa-download" aria-hidden="true"></i> Download PDF</a></div>
+    </header>
     <div class="cv_font">
       {{ content }}
     </div>

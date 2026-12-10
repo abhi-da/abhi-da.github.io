@@ -1,7 +1,7 @@
 ---
 title: "Pricing, Technology, and Enforcement in Markets with Digital Piracy: A Hotelling Approach"
 collection: publications
-permalink: /publications/publication 1
+permalink: /publications/digital-piracy/
 excerpt: "Working paper with Prabhat Sahu on pricing, technology and enforcement in markets with digital piracy, using a Hotelling model."
 date: 2026-02-27
 venue: 'SSRN Working Paper'

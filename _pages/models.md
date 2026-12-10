@@ -2,6 +2,7 @@
 layout: single
 title: "Interactive Models"
 permalink: /models/
+author_profile: true
 classes: wide
 excerpt: "Move the sliders and watch the Solow and overlapping-generations models respond."
 ---

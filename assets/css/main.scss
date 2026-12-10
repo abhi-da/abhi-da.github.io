@@ -29,7 +29,7 @@
 }
 
 .cv_font {
-  font-size: .65em;
+  font-size: .95em;
 }
 
 /* Print Styles for PDF Export */
@@ -183,6 +183,40 @@ html { scroll-behavior: smooth; }
 .mdl .ok { color: #5fd4a6; font-weight: 600; }
 .mdl .bad { color: #ff7aa8; font-weight: 600; }
 
+/* ----- expandable sidebar ----- */
+#sidebar-toggle {
+  position: fixed; left: 0.8rem; top: 5.2rem; z-index: 9980; width: 2rem; height: 2rem; padding: 0;
+  border-radius: 50%; border: 1px solid $line; background: $background-color; color: $text-color;
+  font-size: 1.3rem; line-height: 1; cursor: pointer; opacity: 0.7; transition: opacity 0.15s, border-color 0.15s;
+}
+#sidebar-toggle:hover { opacity: 1; border-color: $accent; }
+html.sb-off .sidebar { display: none; }
+@media (min-width: 1024px) {
+  html.sb-off #main .archive, html.sb-off #main .page, html.sb-off #main .page__related,
+  html.no-sb #main .archive, html.no-sb #main .page, html.no-sb #main .page__related {
+    float: none; width: 100%; padding-right: 0; margin-left: auto; margin-right: auto;
+  }
+  html.sb-off #main .archive, html.no-sb #main .archive { max-width: 1000px; }
+}
+
+/* ----- CV ----- */
+.cv-head { margin: 0 0 1.4rem; }
+.cv-head .page__title { margin: 0; }
+.cv-tagline { margin: 0.2rem 0 0.2rem; font-size: 1.05em; }
+.cv-meta { margin: 0 0 0.6rem; }
+.cv_font h2 { font-size: 1.15rem; margin: 1.6rem 0 0.5rem; padding-bottom: 0.3rem; border-bottom: 1px solid $line; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
+.cv_font hr { display: none; }
+.cv_font ul { margin: 0.3rem 0 0.8rem; }
+.cv-year { float: right; opacity: 0.65; font-weight: normal; }
+
+/* ----- small screens ----- */
+@media (max-width: 600px) {
+  .hero h2 { font-size: 1.75rem; }
+  .cv-year { float: none; display: block; }
+  .plain-row .muted { white-space: normal; }
+  #sidebar-toggle { top: 4.6rem; }
+}
+
 @media print {
-  #read-progress, #note-filter { display: none !important; }
+  #read-progress, #note-filter, #sidebar-toggle { display: none !important; }
 }

@@ -9,6 +9,25 @@
     }
     window.addEventListener("scroll", update, { passive: true }); window.addEventListener("resize", update); update();
 
+    var root = document.documentElement, sb = document.querySelector(".sidebar");
+    if (!sb) { root.classList.add("no-sb"); }
+    else {
+      var tg = document.createElement("button"); tg.id = "sidebar-toggle"; tg.type = "button";
+      var sync = function () {
+        var off = root.classList.contains("sb-off");
+        tg.innerHTML = off ? "&rsaquo;" : "&lsaquo;";
+        tg.setAttribute("aria-label", off ? "Show profile sidebar" : "Hide profile sidebar");
+        tg.title = off ? "Show profile" : "Hide profile";
+        tg.setAttribute("aria-expanded", off ? "false" : "true");
+      };
+      tg.addEventListener("click", function () {
+        root.classList.toggle("sb-off");
+        try { localStorage.setItem("sidebar", root.classList.contains("sb-off") ? "off" : "on"); } catch (e) {}
+        sync();
+      });
+      sync(); document.body.appendChild(tg);
+    }
+
     var here = location.pathname.replace(/index\.html$/, "");
     document.querySelectorAll(".greedy-nav .visible-links a").forEach(function (a) {
       var path = a.pathname.replace(/index\.html$/, "");

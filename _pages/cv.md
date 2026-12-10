@@ -2,32 +2,14 @@
 layout: cv-archive
 title: "CV"
 permalink: /cv/
+author_profile: true
+classes: wide
 cv_name: "Abhijeet K Mishra"
 cv_tagline: "Ph.D. Candidate, Development Studies · IGIDR"
 cv_email: "abhijeet.m@igidr.ac.in"
 cv_location: "Mumbai, India"
 cv_website: "abhi-da.github.io"
 ---
-<style>
-.cv-year {
-  float: right;
-  opacity: 0.65;
-  font-weight: normal;
-}
-
-@media (max-width: 600px) {
-  .cv-year {
-    float: none;
-    display: block;
-    margin-top: 0.2em;
-  }
-}
-</style>
-
-<a href="/assets/cv.pdf" class="btn btn--primary" download>
-<i class="fas fa-download"></i> Download CV (PDF)
-</a>
-
 ## Research Interests
 
 Game theory, network economics, contest theory, public goods provision, industrial organization, political economy.
