@@ -15,17 +15,22 @@
 
     var box = document.getElementById("note-filter");
     if (box) {
+      var cards = function () { return document.querySelectorAll(".note-card"); };
       box.addEventListener("input", function () {
         var q = box.value.trim().toLowerCase();
-        document.querySelectorAll(".note-card").forEach(function (card) {
-          var shown = 0;
+        cards().forEach(function (card) {
+          var shown = 0, subj = card.getAttribute("data-subject").toLowerCase();
           card.querySelectorAll("li").forEach(function (li) {
-            var hit = !q || li.textContent.toLowerCase().indexOf(q) !== -1 || card.getAttribute("data-subject").toLowerCase().indexOf(q) !== -1;
+            var hit = !q || li.textContent.toLowerCase().indexOf(q) !== -1 || subj.indexOf(q) !== -1;
             li.style.display = hit ? "" : "none"; if (hit) shown++;
           });
           card.style.display = shown ? "" : "none";
+          card.open = !!q && shown > 0;
         });
       });
+      var oa = document.getElementById("note-open-all"), ca = document.getElementById("note-close-all");
+      if (oa) oa.addEventListener("click", function () { cards().forEach(function (c) { if (c.style.display !== "none") c.open = true; }); });
+      if (ca) ca.addEventListener("click", function () { cards().forEach(function (c) { c.open = false; }); });
     }
   });
 })();

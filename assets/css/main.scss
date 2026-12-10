@@ -155,19 +155,42 @@ blockquote.eren, .page__content blockquote {
   padding: 0.8rem 1.1rem; font-style: normal;
 }
 
-/* ----- notes index ----- */
+/* ----- notes index (folders) ----- */
+.note-tools { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0.3rem 0 1.2rem; }
 #note-filter {
-  width: 100%; max-width: 28rem; padding: 0.6rem 0.9rem; border-radius: 999px;
-  border: 1px solid $card-line; background: $card-bg; color: $text-color; margin: 0.3rem 0 1.2rem; font-size: 0.95rem;
+  flex: 1 1 16rem; max-width: 28rem; padding: 0.6rem 0.9rem; border-radius: 999px;
+  border: 1px solid $card-line; background: $card-bg; color: $text-color; font-size: 0.95rem;
 }
 #note-filter:focus { outline: none; border-color: $accent; }
-.note-card { border: 1px solid $card-line; border-radius: 14px; padding: 0.9rem 1.2rem 0.6rem; margin: 0 0 1.1rem; background: $card-bg; }
-.note-card h2 { margin: 0.1rem 0 0.6rem; font-size: 1.35rem; border: 0; }
-.note-card ul { list-style: none; margin: 0; padding: 0; }
-.note-card li { padding: 0.5rem 0; border-top: 1px solid $card-line; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.tool-btn {
+  padding: 0.45rem 0.95rem; border-radius: 999px; border: 1px solid $card-line; background: transparent;
+  color: $text-color; cursor: pointer; font-size: 0.82rem; transition: border-color 0.15s, background 0.15s;
+}
+.tool-btn:hover { border-color: $accent; background: rgba(242, 19, 104, 0.15); }
+
+.note-card { border: 1px solid $card-line; border-radius: 14px; margin: 0 0 0.9rem; background: $card-bg; overflow: hidden; transition: border-color 0.15s; }
+.note-card:hover, .note-card[open] { border-color: rgba(242, 19, 104, 0.6); }
+.note-card summary {
+  display: flex; align-items: center; gap: 0.75rem; padding: 0.9rem 1.2rem; cursor: pointer;
+  list-style: none; user-select: none;
+}
+.note-card summary::-webkit-details-marker { display: none; }
+.note-card summary::after {
+  content: "\203A"; margin-left: auto; font-size: 1.6rem; line-height: 1; opacity: 0.6; transition: transform 0.2s;
+}
+.note-card[open] summary::after { transform: rotate(90deg); }
+.note-card .folder-ico { color: $accent; font-size: 1.35rem; width: 1.8rem; text-align: center; }
+.note-card .ico-open { display: none; }
+.note-card[open] .ico-open { display: inline-block; }
+.note-card[open] .ico-closed { display: none; }
+.note-card .folder-title { font-family: "Source Serif 4", Georgia, serif; font-size: 1.3rem; font-weight: 600; }
+.note-card .pill { margin-left: 0; }
+.note-card ul { list-style: none; margin: 0; padding: 0 1.2rem 0.5rem; border-top: 1px solid $card-line; }
+.note-card li { padding: 0.55rem 0; border-top: 1px solid $card-line; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: baseline; }
 .note-card li:first-child { border-top: 0; }
 .note-card li a { text-decoration: none; }
 .note-card li a:hover { text-decoration: underline; }
+.note-card li a i { opacity: 0.6; margin-right: 0.3rem; }
 .note-card li small { opacity: 0.65; white-space: nowrap; }
 
 /* ----- interactive models page ----- */
@@ -181,6 +204,33 @@ blockquote.eren, .page__content blockquote {
 .mdl .out { font-size: 0.9em; line-height: 1.6; margin-top: 0.8rem; padding: 0.7rem; background: rgba(0, 0, 0, 0.3); border: 1px solid $card-line; border-radius: 8px; }
 .mdl .ok { color: #5fd4a6; font-weight: bold; }
 .mdl .bad { color: #ff7aa8; font-weight: bold; }
+
+/* ----- sidebar profile ----- */
+.author__avatar img {
+  border: 0; padding: 4px;
+  background: conic-gradient(from 210deg, $accent, #ff9ac4, #7b61ff, $accent);
+  box-shadow: 0 0 0 4px $background-color, 0 10px 30px rgba(242, 19, 104, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.author__avatar img:hover { transform: rotate(-2deg) scale(1.03); box-shadow: 0 0 0 4px $background-color, 0 14px 38px rgba(242, 19, 104, 0.55); }
+.author__name { font-family: "Source Serif 4", Georgia, serif; font-size: 1.45rem; letter-spacing: -0.01em; }
+.author__bio { opacity: 0.85; }
+.author__chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.7rem 0 0.2rem; }
+.author__chips span {
+  font-size: 0.68rem; padding: 0.18rem 0.6rem; border-radius: 999px; letter-spacing: 0.02em;
+  border: 1px solid $card-line; background: $card-bg; transition: border-color 0.15s, background 0.15s;
+}
+.author__chips span:hover { border-color: $accent; background: rgba(242, 19, 104, 0.16); }
+.author__epigraph {
+  margin: 0.8rem 0 0.2rem; padding-left: 0.7rem; border-left: 2px solid $accent;
+  font-family: "Source Serif 4", Georgia, serif; font-style: italic; font-size: 0.9rem; line-height: 1.4; opacity: 0.9;
+}
+.author__epigraph small { display: block; font-family: "Inter", sans-serif; font-style: normal; font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.6; margin-top: 0.15rem; }
+.author__urls li { transition: transform 0.15s; }
+.author__urls li:hover { transform: translateX(3px); }
+.author__urls li a { text-decoration: none; }
+.author__urls li a:hover { color: $accent; }
+.author__urls li i { color: $accent; opacity: 0.85; }
 
 @media print {
   #read-progress, #to-top, #note-filter { display: none !important; }
