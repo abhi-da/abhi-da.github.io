@@ -11,7 +11,7 @@ cv_website: "abhi-da.github.io"
 <style>
 .cv-year {
   float: right;
-  color: #666;
+  opacity: 0.65;
   font-weight: normal;
 }
 

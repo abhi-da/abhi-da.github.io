@@ -13,6 +13,12 @@
     }
     window.addEventListener("scroll", update, { passive: true }); window.addEventListener("resize", update); update();
 
+    var here = location.pathname.replace(/index\.html$/, "");
+    document.querySelectorAll(".greedy-nav .visible-links a").forEach(function (a) {
+      var path = a.pathname.replace(/index\.html$/, "");
+      if (path.length > 1 && (here === path || here.indexOf(path) === 0)) a.classList.add("is-active");
+    });
+
     var box = document.getElementById("note-filter");
     if (box) {
       var cards = function () { return document.querySelectorAll(".note-card"); };

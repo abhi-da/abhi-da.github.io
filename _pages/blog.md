@@ -7,8 +7,6 @@ classes: wide
 
 Welcome to my blog. Here I write about travel, research, thoughts, and experiences.
 
----
-
 {% assign grouped_by_category = site.posts | group_by: "category" %}
 
 {% for cat_group in grouped_by_category %}
@@ -24,13 +22,16 @@ Welcome to my blog. Here I write about travel, research, thoughts, and experienc
 ### {{ sub_group.name }}
 {% endif %}
 
+<div class="post-list">
 {% for post in sub_group.items %}
-* [{{ post.title }}]({{ post.url | relative_url }}){% if post.date %} — *{{ post.date | date: "%B %d, %Y" }}*{% endif %}
+  <a class="post-row" href="{{ post.url | relative_url }}">
+    <span class="post-title">{{ post.title }}</span>
+    <span class="post-date">{% if post.date %}{{ post.date | date: "%b %d, %Y" }}{% endif %}</span>
+  </a>
 {% endfor %}
+</div>
 
 {% endfor %}
-
----
 
 {% endif %}
 {% endfor %}

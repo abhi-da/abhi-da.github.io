@@ -232,6 +232,75 @@ blockquote.eren, .page__content blockquote {
 .author__urls li a:hover { color: $accent; }
 .author__urls li i { color: $accent; opacity: 0.85; }
 
+/* ----- masthead ----- */
+.masthead {
+  position: sticky; top: 0; z-index: 9990;
+  background: rgba(20, 16, 16, 0.82); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid $card-line;
+}
+.greedy-nav a { transition: color 0.15s; }
+.greedy-nav .visible-links a:hover { color: $accent; }
+.greedy-nav .visible-links a.is-active { color: $accent; box-shadow: 0 2px 0 $accent; }
+.site-title { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; }
+
+/* ----- archive cards: publications, talks, teaching ----- */
+.archive .list__item .archive__item {
+  border: 1px solid $card-line; border-radius: 12px; padding: 1rem 1.2rem; margin: 0 0 0.9rem;
+  background: $card-bg; transition: transform 0.15s, border-color 0.15s;
+}
+.archive .list__item .archive__item:hover { transform: translateY(-2px); border-color: $accent; }
+.archive .list__item .archive__item-title { margin: 0.2rem 0 0.3rem; font-size: 1.2rem; }
+.archive .list__item .archive__item-excerpt { margin: 0.5rem 0 0; font-size: 0.9em; opacity: 0.85; }
+.pill--lead { margin: 0 0 0.3rem; display: inline-block; color: $accent; border-color: rgba(242, 19, 104, 0.5); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.6em; }
+.talk_date, .talk_venue, .small_grey { opacity: 0.8; }
+
+/* ----- contact ----- */
+.lead { font-size: 1.08em; max-width: 42rem; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.9rem; margin: 1.2rem 0 1.4rem; }
+.contact-card {
+  display: flex; flex-direction: column; gap: 0.15rem; padding: 1.1rem 1.2rem; border-radius: 14px;
+  border: 1px solid $card-line; background: $card-bg; color: $text-color; text-decoration: none;
+  transition: transform 0.18s, border-color 0.18s, background 0.18s;
+}
+.contact-card:hover { transform: translateY(-4px); border-color: $accent; background: rgba(242, 19, 104, 0.12); color: $text-color; }
+.contact-card i { font-size: 1.6rem; color: $accent; margin-bottom: 0.5rem; }
+.contact-card .c-label { font-size: 0.7em; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.65; }
+.contact-card .c-val { font-weight: 600; word-break: break-word; }
+.contact-where h4 i { color: $accent; margin-right: 0.35rem; }
+
+/* ----- thesis ----- */
+.thesis-hero h2 { font-size: 1.8rem; }
+.thesis-meta { opacity: 0.85; font-size: 0.9em; }
+.thesis-meta i { color: $accent; margin-right: 0.3rem; }
+.small-note { opacity: 0.65; font-size: 0.85em; margin-top: -0.4rem; }
+.chapter { border: 1px solid $card-line; border-radius: 14px; margin: 0 0 0.8rem; background: $card-bg; overflow: hidden; transition: border-color 0.15s; }
+.chapter:hover, .chapter[open] { border-color: rgba(242, 19, 104, 0.6); }
+.chapter summary { display: flex; align-items: center; gap: 0.9rem; padding: 0.9rem 1.2rem; cursor: pointer; list-style: none; user-select: none; }
+.chapter summary::-webkit-details-marker { display: none; }
+.chapter summary::after { content: "\203A"; margin-left: auto; font-size: 1.6rem; opacity: 0.6; transition: transform 0.2s; }
+.chapter[open] summary::after { transform: rotate(90deg); }
+.chapter .ch-num {
+  flex: 0 0 2.2rem; height: 2.2rem; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: $accent; color: #fff; font-weight: 600; font-family: "Source Serif 4", Georgia, serif;
+}
+.chapter .ch-title { font-family: "Source Serif 4", Georgia, serif; font-size: 1.15rem; font-weight: 600; line-height: 1.3; }
+.chapter .pill { margin-left: 0; white-space: nowrap; }
+.chapter .ch-body { padding: 0.2rem 1.4rem 1rem; border-top: 1px solid $card-line; }
+.chapter .ch-body .meta { margin: 0.8rem 0 0.3rem; font-size: 0.72em; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.65; }
+.chapter .ch-body p { font-size: 0.93em; }
+@media (max-width: 600px) { .chapter summary { flex-wrap: wrap; } .chapter summary::after { display: none; } }
+
+/* ----- blog ----- */
+.post-list { margin: 0.4rem 0 1.4rem; border: 1px solid $card-line; border-radius: 12px; overflow: hidden; background: $card-bg; }
+.post-row {
+  display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 0.7rem 1.1rem;
+  border-top: 1px solid $card-line; color: $text-color; text-decoration: none; transition: background 0.15s, padding-left 0.15s;
+}
+.post-row:first-child { border-top: 0; }
+.post-row:hover { background: rgba(242, 19, 104, 0.12); padding-left: 1.4rem; color: $text-color; }
+.post-row .post-title { font-weight: 600; }
+.post-row .post-date { font-size: 0.8em; opacity: 0.65; white-space: nowrap; }
+
 @media print {
   #read-progress, #to-top, #note-filter { display: none !important; }
   .page__content img[src$=".svg"] { box-shadow: none; }
