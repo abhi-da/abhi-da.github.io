@@ -10,6 +10,20 @@
     window.addEventListener("scroll", update, { passive: true }); window.addEventListener("resize", update); update();
 
     var root = document.documentElement, sb = document.querySelector(".sidebar");
+    var th = document.createElement("button"); th.id = "theme-toggle"; th.type = "button";
+    var syncTheme = function () {
+      var light = root.getAttribute("data-theme") === "light";
+      th.textContent = light ? "\u263E" : "\u2600";
+      th.title = light ? "Switch to dark theme" : "Switch to light theme";
+      th.setAttribute("aria-label", th.title);
+    };
+    th.addEventListener("click", function () {
+      var light = root.getAttribute("data-theme") === "light";
+      if (light) root.removeAttribute("data-theme"); else root.setAttribute("data-theme", "light");
+      try { localStorage.setItem("theme", light ? "dark" : "light"); } catch (e) {}
+      syncTheme();
+    });
+    syncTheme(); document.body.appendChild(th);
     if (!sb) { root.classList.add("no-sb"); }
     else {
       var tg = document.createElement("button"); tg.id = "sidebar-toggle"; tg.type = "button";

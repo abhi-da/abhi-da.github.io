@@ -1,0 +1,16 @@
+/* Theme partials that carry colours. Imported a second time under html[data-theme="light"]
+   (see assets/css/main.scss), so the light theme is the same stylesheet re-coloured. */
+@import "minimal-mistakes/base";
+@import "minimal-mistakes/forms";
+@import "minimal-mistakes/tables";
+@import "minimal-mistakes/buttons";
+@import "minimal-mistakes/notices";
+@import "minimal-mistakes/masthead";
+@import "minimal-mistakes/navigation";
+@import "minimal-mistakes/footer";
+@import "minimal-mistakes/search";
+@import "minimal-mistakes/syntax";
+@import "minimal-mistakes/utilities";
+@import "minimal-mistakes/page";
+@import "minimal-mistakes/archive";
+@import "minimal-mistakes/sidebar";

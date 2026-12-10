@@ -27,3 +27,9 @@ bundle install
 
 - A note only appears on the site if its file starts with a `---` front-matter block that includes `layout`, `title`, `subject` and `order`.
 - Maths uses MathJax 3, configured in `_includes/head/custom.html` (`$...$` inline, `$$...$$` display).
+
+## Themes
+
+The site is dark by default and has a light theme (button at the bottom right). The light theme is not a second
+stylesheet: `assets/css/main.scss` re-runs the theme partials listed in `_sass/light-theme.scss` with light colours,
+scoped to `html[data-theme="light"]`. Site-specific colours use the CSS variables defined near the top of `main.scss`.
