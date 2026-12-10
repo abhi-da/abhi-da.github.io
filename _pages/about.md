@@ -27,6 +27,22 @@ I also love exploring random hobbies in my free time:
 
 
 
+### What I Work On
+* **Networks:** how people choose whom to connect to, and why links form or break.
+* **Public goods and contests:** who contributes, who free rides, and what strategic rivalry does to effort.
+* **Industrial organization:** strategic interaction between firms, platforms and regulators.
+
+### Latest Notes
+{% assign latest = site.notes | sort: "date" | reverse %}
+<ul>
+{% for n in latest limit: 5 %}
+  <li><a href="{{ n.url | relative_url }}"><strong>{{ n.title }}</strong></a> <small>({{ n.subject }})</small></li>
+{% endfor %}
+</ul>
+Want to play with the models instead of reading about them? Try the [interactive Solow and overlapping-generations explorers]({{ '/models/' | relative_url }}).
+
+---
+
 > "We're born free. All of us. Free. Some don't believe it, some try to take it away. To hell with them! Water like fire, mountains of ice... Lay your eyes on that, and you'll know what freedom is, that it's worth fighting for! Fight to live, risk it all for even a glimmer of real freedom!... Fight. Fight. Fight. FIGHT! FIGHT!!!"  
 > — **Eren Yeager, Attack on Titan**
 

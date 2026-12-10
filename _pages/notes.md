@@ -5,6 +5,8 @@ permalink: /notes/
 classes: wide
 ---
 
+My study notes, written out in full so that every step can be followed. Looking for something to play with? See the [interactive models]({{ '/models/' | relative_url }}).
+
 {% assign grouped_notes = site.notes | group_by: "subject" %}
 
 {% for group in grouped_notes %}
