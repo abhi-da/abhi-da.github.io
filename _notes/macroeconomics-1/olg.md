@@ -181,6 +181,10 @@ $$N_{t+1} = (1+n)N_t.$$
 
 - Because only the young work, the **labour force** in period $t$ is just $N_t$, even though total population is $L_t$.
 
+![Overlapping generations timeline]({{ '/assets/images/notes/olg_0_timeline.svg' | relative_url }}){: .align-center}
+
+*Figure 1. Overlapping generations. Each generation is young for one period and old for the next. In period $t$ the young supply labour and save, and the old consume the savings (with interest) they made in period $t-1$. Because the chain of generations has no last member and no one ever trades with the unborn, the First Welfare Theorem can fail.*
+
 ### 2.3  The life cycle
 
 A member of generation $t$:
@@ -279,6 +283,10 @@ $$s_r \gtrless 0 \quad\text{according as}\quad \text{substitution effect} \gtrle
 
 ---
 
+![Substitution and income effects of a higher interest rate]({{ '/assets/images/notes/olg_1_budget_effects.svg' | relative_url }}){: .align-center}
+
+*Figure 2. Why $s_r$ is ambiguous. A higher return rotates the budget line outwards. The substitution effect (A to B) lowers young-age consumption and raises saving; the income effect (B to C) raises young-age consumption and lowers saving. With log utility the two cancel exactly, so $s_r=0$. Drawn with $\beta=0.5$, wage 1 and the return rising from 1.0 to 1.7.*
+
 ## 5  Aggregation and the Law of Motion of Capital
 
 ### 5.1  Who gets which income
@@ -363,6 +371,10 @@ An upward-sloping phase line can still bend either way. Its curvature involves t
 **Contrast with Solow.** In Solow, concavity of $sf(k)$ guaranteed a unique, globally stable steady state. Here, even though $f$ has diminishing returns and satisfies the Inada conditions, none of those guarantees survive. The reason is that saving is now a complicated function of $w$ and $r$, which both depend on $k$ in opposite directions: more capital raises the wage (raising saving) and lowers the return (which can lower or raise saving).
 
 ---
+
+![Possible phase lines of the OLG model]({{ '/assets/images/notes/olg_3_dynamics_cases.svg' | relative_url }}){: .align-center}
+
+*Figure 3. What can go wrong. The phase line $k_{t+1}=\Phi(k_t)$ need not be a tidy concave curve. Illustrative shapes (not computed from the model): (a) one stable steady state, as in Solow; (b) several steady states, with a poverty trap; (c) no positive steady state. Open circles are unstable.*
 
 ## 8  The Steady State and the Golden Rule
 
@@ -455,6 +467,10 @@ $f'(k) = n+\delta$ with $\delta=1$ gives $\alpha k^{\alpha-1} = 1+n$:
 
 $$k_g = \left(\frac{\alpha}{1+n}\right)^{\frac{1}{1-\alpha}}.$$
 
+![Phase line and per capita consumption in the log-Cobb-Douglas OLG model]({{ '/assets/images/notes/olg_2_phase_line.svg' | relative_url }}){: .align-center}
+
+*Figure 4. The closed-form case with $\alpha=0.2$, $\beta=0.5$, $n=0$, $\delta=1$. Left: the phase line crosses the 45 degree line once, at $k^*=0.192$, and the staircase converges from any starting point. Right: per capita consumption peaks at the golden rule $k_g=0.134$; the steady state $k^*$ lies to the right, with lower consumption ($0.2635$ against $0.2675$), so there is too much capital.*
+
 ### 9.5  When is the steady state inefficient?
 
 $k^*>k_g$ if and only if
@@ -464,6 +480,12 @@ $$\frac{1}{1+n}\,\frac{\beta}{1+\beta}\,(1-\alpha) > \frac{\alpha}{1+n} \quad\Lo
 The left-hand side is the saving rate out of wages. The right-hand side is the ratio of capital's share to labour's share. **If households save a large enough fraction of their (labour) income, the economy ends up with too much capital**, even though everyone is optimising.
 
 **Example.** $\beta=\tfrac12$, $\alpha=\tfrac15$: $\beta/(1+\beta)=\tfrac13$ and $\alpha/(1-\alpha)=\tfrac14$. Since $\tfrac13>\tfrac14$, the steady state is dynamically inefficient.
+
+**A bound on $\beta$.** Because $\beta<1$ means $\beta/(1+\beta)<\tfrac12$, the condition can only hold if $\alpha/(1-\alpha)<\tfrac12$, that is $\alpha<\tfrac13$. Equivalently, inefficiency requires $\beta>\alpha/(1-2\alpha)$. The next figure shows this region.
+
+![Parameter region where the OLG steady state is inefficient]({{ '/assets/images/notes/olg_4_parameter_region.svg' | relative_url }}){: .align-center}
+
+*Figure 5. Where inefficiency arises. The shaded region is $\beta>\alpha/(1-2\alpha)$, equivalent to $\beta/(1+\beta)>\alpha/(1-\alpha)$. The two examples are the points marked: $(0.2,\,0.5)$ is inefficient, $(0.3,\,0.9)$ also. For $\alpha\ge 1/3$ no $\beta<1$ is high enough.*
 
 ---
 

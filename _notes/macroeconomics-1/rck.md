@@ -314,6 +314,10 @@ $$\boxed{\;f'(k^*) = \rho + \theta g + \delta\;}\qquad\text{(modified golden rul
 
 The two loci divide the $(k,c)$ plane into four regions. Horizontal movement: $k$ rises ($\dot k>0$) below the hump and falls ($\dot k<0$) above it. Vertical movement: $c$ rises ($\dot c>0$) to the left of $k^*$ and falls ($\dot c<0$) to the right. Putting the two together, trajectories in every region are pushed away from the steady state, except for exactly two trajectories (one from the left, one from the right) that run into it. These form the **saddle path**.
 
+![RCK phase diagram with saddle path]({{ '/assets/images/notes/rck_1_phase_diagram.svg' | relative_url }}){: .align-center}
+
+*Figure 1. The phase diagram. The vertical line is $\dot c=0$ and the hump is $\dot k=0$; they cross at the steady state. Grey arrows give the direction of motion in each region. Of all the paths, only the saddle path (black) reaches the steady state. A higher starting $c$ exhausts capital in finite time; a lower one piles up capital and violates the transversality condition.*
+
 ### 5.4  Why only the saddle path is an equilibrium
 
 Given the initial $k_0$, the household picks the initial $c(0)$. The possibilities:
@@ -325,6 +329,10 @@ Given the initial $k_0$, the household picks the initial $c(0)$. The possibiliti
 **Key point.** The transversality condition is what rules out explosive over-saving. This is the source of dynamic efficiency in RCK.
 
 ---
+
+![Transition from low capital in the RCK model]({{ '/assets/images/notes/rck_4_transition.svg' | relative_url }}){: .align-center}
+
+*Figure 2. Transition from $k_0$ below $k^*$ along the saddle path. Capital and consumption rise towards their steady-state values, and the saving rate $1-c/y$ starts high and falls to $s^*$. In RCK the saving rate is chosen by households, not fixed as in Solow.*
 
 ## 6  The Steady State and Its Stability
 
@@ -387,6 +395,10 @@ Since $\rho+\theta g > n+g$, $s^*<\alpha$: the saving rate is below capital's sh
 
 ---
 
+![Effect of a rise in the discount rate]({{ '/assets/images/notes/rck_2_impatience_shock.svg' | relative_url }}){: .align-center}
+
+*Figure 3. A permanent rise in the discount rate $\rho$ (from 0.04 to 0.06). The $\dot c=0$ locus shifts left. Consumption jumps up on impact, because households value the present more, and then falls as capital is run down to the lower steady state $k^*_1$. A jump of $c$ is only possible because $c$ is a jump variable.*
+
 ## 8  The Social Planner
 
 A benevolent planner who maximises the same utility function subject only to the **resource constraint** (no prices, no markets) solves
@@ -445,6 +457,10 @@ $$r^* - (n+g) = \rho + \theta g - n - g = \rho - n - (1-\theta)g = B > 0.$$
 - $B>0$ makes the interest rate exceed the growth rate, so the present value of the economy's resources is finite: $\int e^{-\int(r-n)}\,dt<\infty$ as discounting beats growth. That is exactly the hidden condition for the First Welfare Theorem in 9.2.
 
 Equivalently, $k^*<k_{gr}$ (Section 6.2). **The economy never over-accumulates.** Because households are impatient, they stop accumulating once the return has fallen to $\rho+\theta g$, which is strictly above $n+g$. They never push the return down to the growth rate, and the TVC rules out any path that tries.
+
+![Dynamic efficiency in RCK versus Solow]({{ '/assets/images/notes/rck_3_efficiency.svg' | relative_url }}){: .align-center}
+
+*Figure 4. Dynamic efficiency. Left: in RCK the net return $f'(k)-\delta$ at the steady state equals $\rho+\theta g$ and stays above $n+g$, so $B>0$ and there is no over-accumulation. Right: a Solow economy with a very high saving rate ($s=0.5$) has a steady state to the right of the golden rule, where the return is below $n+g$: dynamically inefficient.*
 
 ### 9.5  Where Nash and Pareto come apart: the overlapping generations (OLG) economy
 

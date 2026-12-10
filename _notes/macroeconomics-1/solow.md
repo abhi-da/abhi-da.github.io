@@ -251,6 +251,10 @@ Define $h(k) = s f(k) - (n+g+\delta)k$. Then:
 
 A strictly concave function that starts at zero, rises, and then falls must cross zero exactly once for $k>0$. So there is **exactly one** positive steady state $k^*$.
 
+![Solow diagram: saving curve, break-even line and steady state]({{ '/assets/images/notes/solow_1_diagram.svg' | relative_url }}){: .align-center}
+
+*Figure 1. The Solow diagram. Left: actual investment $sf(k)$ lies above break-even investment $(n+g+\delta)k$ when $k<k^*$, so capital deepens; it lies below when $k>k^*$, so capital shrinks. Right: the same story as $\dot k$ against $k$, with arrows showing the flow towards $k^*$. Parameters are those of the worked example in Section 8.*
+
 ### 3.3  Stability
 
 At $k^*$, concavity of $h$ with $h(0)=h(k^*)=0$ implies $h'(k^*)<0$. By Preliminary E, $k^*$ is **globally stable** for every starting value $k(0)>0$: if $k<k^*$, investment exceeds break-even and $k$ rises; if $k>k^*$, the reverse.
@@ -319,6 +323,10 @@ Suppose the economy is on its BGP and $s$ rises permanently from $s_0$ to $s_1>s
 
 So the saving rate has a **level effect, not a growth effect**.
 
+![Effect of a permanent rise in the saving rate]({{ '/assets/images/notes/solow_2_saving_rise.svg' | relative_url }}){: .align-center}
+
+*Figure 2. A permanent rise in the saving rate. The saving curve shifts up, so the steady state moves from $k^*_0$ to $k^*_1$ and output per effective worker rises. Along the way capital deepens gradually, not at once, and the growth rate of output per worker is higher only during the transition.*
+
 ### 5.2  Elasticity of steady-state output to $s$
 
 Take logs of $y^* = \left(\frac{s}{n+g+\delta}\right)^{\frac{\alpha}{1-\alpha}}$:
@@ -376,6 +384,10 @@ $$\ln k(t) - \ln k^* = e^{-\lambda t}\big(\ln k(0)-\ln k^*\big).$$
 
 The same $\lambda$ applies to $y$, since $\ln y = \alpha\ln k$ in the Cobb-Douglas case.
 
+![Convergence in the Solow model]({{ '/assets/images/notes/solow_4_convergence.svg' | relative_url }}){: .align-center}
+
+*Figure 3. Convergence. Left: economies starting above and below $k^*$ both approach it, quickly at first and then slowly. Right: the growth rate of $k$ is the gap between $sf(k)/k$ and the break-even rate $n+g+\delta$. The gap is large when $k$ is low and shrinks to zero at $k^*$, which is why poorer economies grow faster when parameters are equal (conditional convergence).*
+
 ### 6.3  Interpretation
 
 - A **larger capital share** gives a **slower** speed: diminishing returns bite less, so the economy approaches $k^*$ more slowly.
@@ -421,6 +433,10 @@ So the golden-rule saving rate equals capital's share of income.
 | Below the golden rule | $k^*<k_{gr}$, $f'(k^*)>n+g+\delta$ | rises in the long run (but falls in the short run) |
 | At the golden rule | $k^*=k_{gr}$ | is maximised |
 | Above the golden rule | $k^*>k_{gr}$, $f'(k^*)<n+g+\delta$ | falls in the long run |
+
+![Golden rule and dynamic inefficiency in Solow]({{ '/assets/images/notes/solow_3_golden_rule.svg' | relative_url }}){: .align-center}
+
+*Figure 4. The golden rule. Left: consumption per effective worker on the balanced growth path is highest at $k_{gr}$, where $f'(k)=n+g+\delta$. Right: the same result against the saving rate, with the peak at $s=\alpha$ for Cobb-Douglas. Capital beyond $k_{gr}$, or saving above $\alpha$ (shaded), lowers consumption in every period, so it is dynamically inefficient. Compare $s=0.2$ with $s=0.5$.*
 
 ### 7.4  Dynamic inefficiency
 
