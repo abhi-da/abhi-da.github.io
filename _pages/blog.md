@@ -22,11 +22,11 @@ Welcome to my blog. Here I write about travel, research, thoughts, and experienc
 ### {{ sub_group.name }}
 {% endif %}
 
-<div class="post-list">
+<div class="plain-list">
 {% for post in sub_group.items %}
-  <a class="post-row" href="{{ post.url | relative_url }}">
-    <span class="post-title">{{ post.title }}</span>
-    <span class="post-date">{% if post.date %}{{ post.date | date: "%b %d, %Y" }}{% endif %}</span>
+  <a class="plain-row" href="{{ post.url | relative_url }}">
+    <span>{{ post.title }}</span>
+    <span class="muted">{% if post.date %}{{ post.date | date: "%b %d, %Y" }}{% endif %}</span>
   </a>
 {% endfor %}
 </div>

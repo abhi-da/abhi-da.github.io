@@ -21,13 +21,11 @@
 
     <!-- Talks -->
     {% if post.collection == 'talks' %}
-      {% if post.type %}<span class="pill pill--lead">{{ post.type }}</span>{% endif %}
       <div class="talk_date"><i class="far fa-clock" aria-hidden="true"></i> {{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</div>
       <div class="talk_venue"><i class="far fa-map"></i> {{ post.venue }}, {{ post.location }}</div>
 
     <!-- Publications -->
     {% elsif post.collection == 'publications' %}
-    <span class="pill pill--lead">Research paper</span>
     <div class="talk_venue">
       {% if post.venue == 'In Prep' %}
         {{post.date | default: "1900-01-01" | date: "%Y" }}, In Prep
@@ -38,7 +36,6 @@
 
     <!-- Teaching -->
     {% elsif post.collection == 'teaching' %}
-      {% if post.type %}<span class="pill pill--lead">{{ post.type }}</span>{% endif %}
       <div class="small_grey">
         <i class="fas fa-university"></i> {{ post.university }}
         {% if post.semester %}

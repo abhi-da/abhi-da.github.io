@@ -7,41 +7,23 @@ classes: wide
 ---
 
 <div class="hero">
-  <p class="kicker">PhD student &middot; Economics &middot; Mumbai</p>
   <h2>Hi, I am Abhijeet.</h2>
-  <p>I am doing my PhD at the Indira Gandhi Institute of Development Research (IGIDR) in Mumbai, after a master's at CESP, JNU. My research is about how human networks form, why people connect, and why those connections sometimes break.</p>
+  <p>I am a PhD student at the Indira Gandhi Institute of Development Research (IGIDR) in Mumbai, after a master's at CESP, JNU. I study how human networks form, why people connect, and why those connections sometimes break.</p>
+  <p class="muted">Network economics &middot; game theory &middot; contests &middot; public goods &middot; industrial organization</p>
   <div class="btn-row">
-    <a class="primary" href="{{ '/notes/' | relative_url }}">Read my notes</a>
-    <a href="{{ '/models/' | relative_url }}">Play with the models</a>
+    <a class="primary" href="{{ '/notes/' | relative_url }}">Notes</a>
+    <a href="{{ '/models/' | relative_url }}">Models</a>
     <a href="{{ '/publications/' | relative_url }}">Research</a>
     <a href="{{ '/cv/' | relative_url }}">CV</a>
   </div>
 </div>
 
-{% assign subjects = site.notes | map: "subject" | uniq %}
-<div class="stat-strip">
-  <div class="stat"><b>{{ site.notes.size }}</b><span>Study notes</span></div>
-  <div class="stat"><b>{{ subjects.size }}</b><span>Courses covered</span></div>
-  <div class="stat"><b>2</b><span>Interactive models</span></div>
-  <div class="stat"><b>{{ site.talks.size }}</b><span>Talks given</span></div>
-</div>
-
-### What I Work On
-<div class="card-grid">
-  <div class="card"><div class="meta">Networks</div><h4>Who links to whom</h4><p>How people choose their connections, and why links form or break.</p></div>
-  <div class="card"><div class="meta">Public goods and contests</div><h4>Free riding and rivalry</h4><p>Who contributes, who free rides, and what rivalry does to effort.</p></div>
-  <div class="card"><div class="meta">Industrial organization</div><h4>Strategic markets</h4><p>Interaction among firms, platforms and regulators, such as digital piracy.</p></div>
-</div>
-
 ### Latest Notes
 {% assign latest = site.notes | sort: "date" | reverse %}
-<div class="card-grid">
+<div class="plain-list">
 {% for n in latest limit: 3 %}
   {% assign mins = n.content | number_of_words | divided_by: 200 | plus: 1 %}
-  <div class="card"><a class="stretch" href="{{ n.url | relative_url }}">
-    <div class="meta">{{ n.subject }} &middot; {{ mins }} min read</div>
-    <h4>{{ n.title }}</h4>
-  </a></div>
+  <a class="plain-row" href="{{ n.url | relative_url }}"><span>{{ n.title }}</span><span class="muted">{{ n.subject }} &middot; {{ mins }} min</span></a>
 {% endfor %}
 </div>
 

@@ -3,13 +3,9 @@
   function ready(fn) { if (document.readyState !== "loading") fn(); else document.addEventListener("DOMContentLoaded", fn); }
   ready(function () {
     var bar = document.createElement("div"); bar.id = "read-progress"; document.body.appendChild(bar);
-    var top = document.createElement("button"); top.id = "to-top"; top.type = "button";
-    top.setAttribute("aria-label", "Back to top"); top.textContent = "↑"; document.body.appendChild(top);
-    top.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
     function update() {
       var h = document.documentElement, max = h.scrollHeight - h.clientHeight, y = window.pageYOffset || h.scrollTop;
       bar.style.width = (max > 0 ? Math.min(100, (y / max) * 100) : 0) + "%";
-      top.classList.toggle("show", y > 600);
     }
     window.addEventListener("scroll", update, { passive: true }); window.addEventListener("resize", update); update();
 
