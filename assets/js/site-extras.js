@@ -1,13 +1,7 @@
-/* Reading-progress bar, back-to-top button and notes filter. No dependencies. */
+/* Theme switch, sidebar toggle, active menu link and notes filter. No dependencies. */
 (function () {
   function ready(fn) { if (document.readyState !== "loading") fn(); else document.addEventListener("DOMContentLoaded", fn); }
   ready(function () {
-    var bar = document.createElement("div"); bar.id = "read-progress"; document.body.appendChild(bar);
-    function update() {
-      var h = document.documentElement, max = h.scrollHeight - h.clientHeight, y = window.pageYOffset || h.scrollTop;
-      bar.style.width = (max > 0 ? Math.min(100, (y / max) * 100) : 0) + "%";
-    }
-    window.addEventListener("scroll", update, { passive: true }); window.addEventListener("resize", update); update();
 
     var root = document.documentElement, sb = document.querySelector(".sidebar");
     var th = document.createElement("button"); th.id = "theme-toggle"; th.type = "button";
@@ -27,18 +21,24 @@
     if (!sb) { root.classList.add("no-sb"); }
     else {
       var tg = document.createElement("button"); tg.id = "sidebar-toggle"; tg.type = "button";
+      var mobile = function () { return window.matchMedia("(max-width: 1023px)").matches; };
+      var isOpen = function () { return mobile() ? root.classList.contains("sb-show") : !root.classList.contains("sb-off"); };
       var sync = function () {
-        var off = root.classList.contains("sb-off");
-        tg.innerHTML = off ? "&rsaquo;" : "&lsaquo;";
-        tg.setAttribute("aria-label", off ? "Show profile sidebar" : "Hide profile sidebar");
-        tg.title = off ? "Show profile" : "Hide profile";
-        tg.setAttribute("aria-expanded", off ? "false" : "true");
+        var open = isOpen();
+        tg.innerHTML = open ? "&lsaquo;" : "&rsaquo;";
+        tg.title = open ? "Hide profile" : "Show profile";
+        tg.setAttribute("aria-label", tg.title);
+        tg.setAttribute("aria-expanded", open ? "true" : "false");
       };
       tg.addEventListener("click", function () {
-        root.classList.toggle("sb-off");
-        try { localStorage.setItem("sidebar", root.classList.contains("sb-off") ? "off" : "on"); } catch (e) {}
+        if (mobile()) { root.classList.toggle("sb-show"); }
+        else {
+          root.classList.toggle("sb-off");
+          try { localStorage.setItem("sidebar", root.classList.contains("sb-off") ? "off" : "on"); } catch (e) {}
+        }
         sync();
       });
+      window.addEventListener("resize", sync);
       sync(); document.body.appendChild(tg);
     }
 
