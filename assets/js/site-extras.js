@@ -34,7 +34,7 @@
         if (mobile()) { root.classList.toggle("sb-show"); }
         else {
           root.classList.toggle("sb-off");
-          try { localStorage.setItem("sidebar", root.classList.contains("sb-off") ? "off" : "on"); } catch (e) {}
+          try { localStorage.setItem("sidebar2", root.classList.contains("sb-off") ? "off" : "on"); } catch (e) {}
         }
         sync();
       });
