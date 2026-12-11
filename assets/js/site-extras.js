@@ -25,7 +25,7 @@
       var isOpen = function () { return mobile() ? root.classList.contains("sb-show") : !root.classList.contains("sb-off"); };
       var sync = function () {
         var open = isOpen();
-        tg.innerHTML = open ? "&lsaquo;" : "&rsaquo;";
+        tg.innerHTML = open ? "&lsaquo; Hide profile" : "Show profile &rsaquo;";
         tg.title = open ? "Hide profile" : "Show profile";
         tg.setAttribute("aria-label", tg.title);
         tg.setAttribute("aria-expanded", open ? "true" : "false");
