@@ -101,7 +101,7 @@ analytics:
 # Site Author
 author:
   name             : "Abhijeet Mishra"
-  avatar           : "/assets/images/bio.jpg"
+  avatar           : "/assets/images/avatar.svg"
   bio              : "PhD student in economics. Networks, games and clean proofs."
   location         : "Mumbai"
   employer         : "Indira Gandhi Institute <br /> of Development Research"

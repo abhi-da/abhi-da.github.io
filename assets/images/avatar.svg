@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Illustrated portrait of Abhijeet">
+  <rect width="400" height="400" fill="#e9e4ee"/>
+  <!-- shoulders and polo shirt -->
+  <path d="M0 400 V345 C0 305 50 290 120 272 L280 272 C350 290 400 305 400 345 V400 Z" fill="#f6f4f0"/>
+  <path d="M140 262 L200 330 L262 262 L290 280 L214 372 L188 372 L112 280 Z" fill="#e4e0da"/>
+  <path d="M128 268 L195 350 L156 288 Z" fill="#cfc9c0"/>
+  <path d="M272 268 L205 350 L244 288 Z" fill="#cfc9c0"/>
+  <path d="M123 262 L150 284" stroke="#b25a4a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M277 262 L250 284" stroke="#b25a4a" stroke-width="5" stroke-linecap="round"/>
+  <!-- neck -->
+  <path d="M164 230 L164 282 C180 312 220 312 236 282 L236 230 Z" fill="#a8704f"/>
+  <path d="M164 262 C180 282 220 282 236 262 L236 275 C220 295 180 295 164 275 Z" fill="#945f42"/>
+  <!-- ears -->
+  <ellipse cx="124" cy="170" rx="11" ry="21" fill="#b3785a"/>
+  <ellipse cx="276" cy="170" rx="11" ry="21" fill="#b3785a"/>
+  <!-- face -->
+  <path d="M128 130 C128 78 160 60 200 60 C240 60 272 78 272 130 L272 180 C272 228 240 260 200 260 C160 260 128 228 128 180 Z" fill="#c08560"/>
+  <!-- hair -->
+  <path d="M124 134 C116 80 148 38 204 36 C256 36 288 76 276 134 C270 112 262 96 250 88 C226 80 176 80 152 90 C138 98 128 114 124 134 Z" fill="#1f1a18"/>
+  <!-- brows -->
+  <path d="M148 128 Q166 118 188 128" stroke="#1f1a18" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M212 128 Q234 118 252 128" stroke="#1f1a18" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <ellipse cx="168" cy="146" rx="11" ry="6" fill="#fff"/>
+  <ellipse cx="232" cy="146" rx="11" ry="6" fill="#fff"/>
+  <circle cx="169" cy="146" r="5" fill="#2a1d17"/>
+  <circle cx="233" cy="146" r="5" fill="#2a1d17"/>
+  <path d="M156 143 Q168 136 181 143" stroke="#1f1a18" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M220 143 Q232 136 244 143" stroke="#1f1a18" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- nose -->
+  <path d="M200 150 C196 170 192 182 188 190 C196 197 208 197 214 190 C210 182 206 170 200 150 Z" fill="#a96f4d" opacity=".55"/>
+  <path d="M190 192 Q200 198 210 192" stroke="#7c4a33" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- moustache, goatee and stubble -->
+  <path d="M166 208 C180 200 192 206 200 208 C208 206 220 200 234 208 C226 218 212 216 200 216 C188 216 174 218 166 208 Z" fill="#1f1a18"/>
+  <path d="M184 232 C192 226 208 226 216 232 C214 248 206 254 200 254 C194 254 186 248 184 232 Z" fill="#1f1a18"/>
+  <path d="M176 224 Q200 232 224 224" stroke="#8a5c43" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M138 196 C146 238 170 256 200 258 C230 256 254 238 262 196 C250 222 230 240 200 240 C170 240 150 222 138 196 Z" fill="#1f1a18" opacity=".2"/>
+</svg>
