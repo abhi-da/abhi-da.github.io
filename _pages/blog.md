@@ -2,8 +2,6 @@
 title: "Blog"
 permalink: /blog/
 layout: single
-author_profile: true
-classes: wide
 ---
 
 Welcome to my blog. Here I write about travel, research, thoughts, and experiences.
@@ -23,9 +21,9 @@ Welcome to my blog. Here I write about travel, research, thoughts, and experienc
 ### {{ sub_group.name }}
 {% endif %}
 
-<div class="plain-list">
+<div class="rows">
 {% for post in sub_group.items %}
-  <a class="plain-row" href="{{ post.url | relative_url }}">
+  <a class="row" href="{{ post.url | relative_url }}">
     <span>{{ post.title }}</span>
     <span class="muted">{% if post.date %}{{ post.date | date: "%b %d, %Y" }}{% endif %}</span>
   </a>

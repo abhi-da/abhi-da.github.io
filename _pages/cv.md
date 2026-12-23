@@ -2,8 +2,6 @@
 layout: cv-archive
 title: "CV"
 permalink: /cv/
-author_profile: true
-classes: wide
 cv_name: "Abhijeet K Mishra"
 cv_tagline: "Ph.D. Candidate, Development Studies · IGIDR"
 cv_email: "abhijeet.m@igidr.ac.in"

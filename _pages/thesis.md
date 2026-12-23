@@ -2,8 +2,6 @@
 layout: single
 title: "Thesis"
 permalink: /thesis/
-author_profile: true
-classes: wide
 ---
 
 **Essays in Economics of Network**  

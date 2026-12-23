@@ -1,6 +1,6 @@
 # abhi-da.github.io
 
-Personal academic website of Abhijeet Mishra, built with [Jekyll](https://jekyllrb.com) and a customised [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme. Live at <https://abhi-da.github.io>.
+Personal academic website of Abhijeet Mishra, built with [Jekyll](https://jekyllrb.com) and a small hand-written theme (no external theme). Live at <https://abhi-da.github.io>.
 
 ## Layout
 
@@ -10,6 +10,8 @@ Personal academic website of Abhijeet Mishra, built with [Jekyll](https://jekyll
 | `_posts/` | Blog posts |
 | `_notes/` | Course notes (Mathematics for Economists, Econometrics I, Macroeconomics I, ...) |
 | `_publications/`, `_talks/`, `_teaching/` | Collection entries listed on their respective pages |
+| `_layouts/`, `_includes/` | The page templates: `default` (page shell), `single` (every page, note and post), `cv-archive` |
+| `assets/css/main.scss`, `assets/js/site.js` | All styling, and the small script for the theme switch, contents box and notes filter |
 | `_data/navigation.yml` | Top navigation bar |
 | `scripts/build_cv.py`, `templates/` | Builds `assets/cv.pdf` from `_pages/cv.md` |
 
@@ -26,10 +28,10 @@ bundle install
 ## Notes
 
 - A note only appears on the site if its file starts with a `---` front-matter block that includes `layout`, `title`, `subject` and `order`.
-- Maths uses MathJax 3, configured in `_includes/head/custom.html` (`$...$` inline, `$$...$$` display).
+- Maths uses MathJax 3, configured in `_includes/head.html` (`$...$` inline, `$$...$$` display).
 
-## Themes
+## Look and feel
 
-The site is dark by default and has a light theme (button at the bottom right). The light theme is not a second
-stylesheet: `assets/css/main.scss` re-runs the theme partials listed in `_sass/light-theme.scss` with light colours,
-scoped to `html[data-theme="light"]`. Site-specific colours use the CSS variables defined near the top of `main.scss`.
+One centred column, no sidebar. The theme follows the visitor's system setting (light or dark) and the Dark/Light
+link in the header overrides it. Colours are CSS variables at the top of `assets/css/main.scss`; change them there.
+Add a new top-level page by creating a file in `_pages/` and adding it to `_data/navigation.yml`.

@@ -2,8 +2,6 @@
 layout: archive
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
-classes: wide
 ---
 
 {% include base_path %}

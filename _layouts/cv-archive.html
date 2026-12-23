@@ -1,35 +1,15 @@
 ---
 layout: default
 ---
-
-{% if page.header.overlay_color or page.header.overlay_image or page.header.image %}
-  {% include page__hero.html %}
-{% elsif page.header.video.id and page.header.video.provider %}
-  {% include page__hero_video.html %}
-{% endif %}
-
-{% if page.url != "/" and site.breadcrumbs %}
-  {% unless paginator %}
-    {% include breadcrumbs.html %}
-  {% endunless %}
-{% endif %}
-
-<div id="main" role="main">
-  {% include sidebar.html %}
-
-  <div class="archive">
-    <header class="cv-head">
-      <h1 id="page-title" class="page__title">{{ page.cv_name | default: page.title }}</h1>
-      {% if page.cv_tagline %}<p class="cv-tagline">{{ page.cv_tagline }}</p>{% endif %}
-      <p class="muted cv-meta">
-        {% if page.cv_email %}<a href="mailto:{{ page.cv_email }}">{{ page.cv_email }}</a>{% endif %}
-        {% if page.cv_location %} &middot; {{ page.cv_location }}{% endif %}
-        {% if page.cv_website %} &middot; {{ page.cv_website }}{% endif %}
-      </p>
-      <div class="btn-row"><a class="primary" href="{{ '/assets/cv.pdf' | relative_url }}" download><i class="fas fa-download" aria-hidden="true"></i> Download PDF</a></div>
-    </header>
-    <div class="cv_font">
-      {{ content }}
-    </div>
+<article>
+  <h1 class="title">{{ page.cv_name | default: page.title }}</h1>
+  {% if page.cv_tagline %}<p class="cv-tagline">{{ page.cv_tagline }}</p>{% endif %}
+  <p class="muted meta">
+    {% if page.cv_email %}<a href="mailto:{{ page.cv_email }}">{{ page.cv_email }}</a>{% endif %}
+    {% if page.cv_location %}&middot; {{ page.cv_location }}{% endif %}
+    &middot; <a href="{{ '/assets/cv.pdf' | relative_url }}" download>Download PDF</a>
+  </p>
+  <div class="prose cv">
+    {{ content }}
   </div>
-</div>
+</article>
