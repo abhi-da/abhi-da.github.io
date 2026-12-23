@@ -43,7 +43,6 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* ----- layout ----- */
 .wrap { max-width: 700px; margin: 0 auto; padding: 1.4rem 1.25rem 3rem; }
-.wrap.wide { max-width: 980px; }
 main { display: block; min-height: 55vh; }
 
 /* ----- header ----- */
@@ -141,17 +140,6 @@ html .no-print .back-btn:first-child:hover { background: var(--code); color: var
 .chapter .ch-num { color: var(--muted); min-width: 1.1rem; }
 .chapter summary .muted { font-size: 0.85rem; white-space: nowrap; }
 .chapter .ch-body { padding: 0 0 0.6rem 1.8rem; color: var(--soft); font-size: 0.95rem; }
-
-/* ----- models ----- */
-.mdl { border-top: 1px solid var(--line); padding: 1rem 0 0.4rem; margin: 0.4rem 0 1.6rem; }
-.mdl-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1.4rem; align-items: start; }
-@media (max-width: 800px) { .mdl-grid { grid-template-columns: 1fr; } }
-.mdl canvas { width: 100%; height: 340px; display: block; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
-.mdl label { display: block; font-size: 0.85rem; margin-top: 0.5rem; color: var(--muted); }
-.mdl input[type=range] { width: 100%; accent-color: var(--accent); }
-.mdl .out { font-size: 0.9rem; line-height: 1.6; margin-top: 0.8rem; padding-top: 0.7rem; border-top: 1px solid var(--line); }
-.mdl .ok { color: #1a8a5a; font-weight: 600; }
-.mdl .bad { color: #c0392b; font-weight: 600; }
 
 /* ----- cv ----- */
 .cv-tagline { margin: 0; color: var(--soft); }

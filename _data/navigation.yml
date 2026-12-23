@@ -15,9 +15,6 @@ main:
   - title: "Notes"
     url: /notes/
 
-  - title: "Models"
-    url: /models/
-
   - title: "Blog"
     url: /blog/
 

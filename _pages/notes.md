@@ -4,7 +4,7 @@ title: "Notes"
 permalink: /notes/
 ---
 
-Study notes, written out in full so that every step can be followed. Open a folder to see what is inside. Looking for something to play with? Try the [interactive models]({{ '/models/' | relative_url }}).
+Study notes, written out in full so that every step can be followed. Open a folder to see what is inside.
 
 <input id="note-filter" type="search" placeholder="Filter notes" aria-label="Filter notes">
 

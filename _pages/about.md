@@ -14,7 +14,7 @@ excerpt: "About me"
 
 <p class="lead">I study how human networks form, why people connect, and why those connections sometimes break. My work is in game theory, network economics, contests and public goods. I did my master's at CESP, JNU.</p>
 
-<p><a href="{{ '/publications/' | relative_url }}">Research</a> &middot; <a href="{{ '/notes/' | relative_url }}">Notes</a> &middot; <a href="{{ '/models/' | relative_url }}">Interactive models</a> &middot; <a href="{{ '/cv/' | relative_url }}">CV</a></p>
+<p><a href="{{ '/publications/' | relative_url }}">Research</a> &middot; <a href="{{ '/notes/' | relative_url }}">Notes</a> &middot; <a href="{{ '/cv/' | relative_url }}">CV</a></p>
 
 <p class="section-label">Latest notes</p>
 {% assign latest = site.notes | sort: "date" | reverse %}
