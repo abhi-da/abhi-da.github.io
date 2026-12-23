@@ -70,9 +70,9 @@ order: 3
 ---
 
 
-# Systematic Method for Constructing Truth Tables for $n$ Statements
+# Systematic Method for Constructing Truth Tables for $$n$$ Statements
 
-When constructing a truth table for $n$ propositional statements $P_1, P_2, P_3, \dots, P_n$, follow this recursive halving procedure to ensure all unique combinations of truth values ($\text{T}$ and $\text{F}$) are systematically enumerated without repetition or omission.
+When constructing a truth table for $$n$$ propositional statements $$P_1, P_2, P_3, \dots, P_n$$, follow this recursive halving procedure to ensure all unique combinations of truth values ($$\text{T}$$ and $$\text{F}$$) are systematically enumerated without repetition or omission.
 
 ---
 
@@ -80,52 +80,52 @@ When constructing a truth table for $n$ propositional statements $P_1, P_2, P_3,
 
 ### **Step 1: Determine Dimensions**
 
-* **Total Rows:** For $n$ binary statements, there are $2^n$ unique truth-value combinations.
-* **Total Columns:** Prepare $n$ initial columns for the input statements $P_1, P_2, \dots, P_n$ (plus additional columns for composite logical expressions as needed).
+* **Total Rows:** For $$n$$ binary statements, there are $$2^n$$ unique truth-value combinations.
+* **Total Columns:** Prepare $$n$$ initial columns for the input statements $$P_1, P_2, \dots, P_n$$ (plus additional columns for composite logical expressions as needed).
 
 ---
 
-### **Step 2: Fill Column 1 ($P_1$)**
+### **Step 2: Fill Column 1 ($$P_1$$)**
 
-* Since there are $2^n$ rows, divide the total rows into two equal halves of size $\frac{2^n}{2} = 2^{n-1}$.
-* Fill the **first $2^{n-1}$ rows** with **$\text{T}$**.
-* Fill the **remaining $2^{n-1}$ rows** with **$\text{F}$**.
-
----
-
-### **Step 3: Fill Column 2 ($P_2$)**
-
-* Halve the block size again to $\frac{2^{n-1}}{2} = 2^{n-2}$.
-* Alternately fill blocks of size $2^{n-2}$ with **$\text{T}$** and **$\text{F}$**:
-* Top half (where $P_1 = \text{T}$): First $2^{n-2}$ rows $\text{T}$, next $2^{n-2}$ rows $\text{F}$.
-* Bottom half (where $P_1 = \text{F}$): Next $2^{n-2}$ rows $\text{T}$, remaining $2^{n-2}$ rows $\text{F}$.
-
-
+* Since there are $$2^n$$ rows, divide the total rows into two equal halves of size $$\frac{2^n}{2} = 2^{n-1}$$.
+* Fill the **first $$2^{n-1}$$ rows** with **$$\text{T}$$**.
+* Fill the **remaining $$2^{n-1}$$ rows** with **$$\text{F}$$**.
 
 ---
 
-### **Step $k$: General Rule for Column $k$ ($P_k$)**
+### **Step 3: Fill Column 2 ($$P_2$$)**
 
-* For the $k$-th column ($1 \le k \le n$), the block size of repeating truth values is:
+* Halve the block size again to $$\frac{2^{n-1}}{2} = 2^{n-2}$$.
+* Alternately fill blocks of size $$2^{n-2}$$ with **$$\text{T}$$** and **$$\text{F}$$**:
+* Top half (where $$P_1 = \text{T}$$): First $$2^{n-2}$$ rows $$\text{T}$$, next $$2^{n-2}$$ rows $$\text{F}$$.
+* Bottom half (where $$P_1 = \text{F}$$): Next $$2^{n-2}$$ rows $$\text{T}$$, remaining $$2^{n-2}$$ rows $$\text{F}$$.
+
+
+
+---
+
+### **Step $$k$$: General Rule for Column $$k$$ ($$P_k$$)**
+
+* For the $$k$$-th column ($$1 \le k \le n$$), the block size of repeating truth values is:
 
 $$\text{Block Size} = 2^{n-k}$$
 
 
-* Alternate between blocks of $2^{n-k}$ $\text{T}$s and $2^{n-k}$ $\text{F}$s until all $2^n$ rows are filled.
-* The final column ($P_n$) will always alternate strictly row-by-row ($2^{n-n} = 2^0 = 1$): $\text{T}, \text{F}, \text{T}, \text{F}, \dots$.
+* Alternate between blocks of $$2^{n-k}$$ $$\text{T}$$s and $$2^{n-k}$$ $$\text{F}$$s until all $$2^n$$ rows are filled.
+* The final column ($$P_n$$) will always alternate strictly row-by-row ($$2^{n-n} = 2^0 = 1$$): $$\text{T}, \text{F}, \text{T}, \text{F}, \dots$$.
 
 ---
 
 # Examples
 
-## 1. Example: $n = 3$ Statements ($A, B, C$)
+## 1. Example: $$n = 3$$ Statements ($$A, B, C$$)
 
-* **Total Rows:** $2^3 = 8$
-* **Column 1 ($A$):** Block size $2^{3-1} = 4 \implies 4\text{ T}'\text{s}, 4\text{ F}'\text{s}$
-* **Column 2 ($B$):** Block size $2^{3-2} = 2 \implies 2\text{ T}'\text{s}, 2\text{ F}'\text{s}, 2\text{ T}'\text{s}, 2\text{ F}'\text{s}$
-* **Column 3 ($C$):** Block size $2^{3-3} = 1 \implies \text{Alternating } 1\text{ T}, 1\text{ F}$
+* **Total Rows:** $$2^3 = 8$$
+* **Column 1 ($$A$$):** Block size $$2^{3-1} = 4 \implies 4\text{ T}'\text{s}, 4\text{ F}'\text{s}$$
+* **Column 2 ($$B$$):** Block size $$2^{3-2} = 2 \implies 2\text{ T}'\text{s}, 2\text{ F}'\text{s}, 2\text{ T}'\text{s}, 2\text{ F}'\text{s}$$
+* **Column 3 ($$C$$):** Block size $$2^{3-3} = 1 \implies \text{Alternating } 1\text{ T}, 1\text{ F}$$
 
-| $A$ | $B$ | $C$ |
+| $$A$$ | $$B$$ | $$C$$ |
 | --- | --- | --- |
 | T | T | T |
 | T | T | F |
@@ -138,12 +138,12 @@ $$\text{Block Size} = 2^{n-k}$$
 
 ---
 
-## 2. Example: $n = 4$ Statements ($A, B, C, D$)
+## 2. Example: $$n = 4$$ Statements ($$A, B, C, D$$)
 
-* **Total Rows:** $2^4 = 16$
-* **Block sizes:** $A = 8$, $B = 4$, $C = 2$, $D = 1$
+* **Total Rows:** $$2^4 = 16$$
+* **Block sizes:** $$A = 8$$, $$B = 4$$, $$C = 2$$, $$D = 1$$
 
-| Row | $A$ | $B$ | $C$ | $D$ |
+| Row | $$A$$ | $$B$$ | $$C$$ | $$D$$ |
 | --- | --- | --- | --- | --- |
 | 1 | T | T | T | T |
 | 2 | T | T | T | F |
@@ -164,12 +164,12 @@ $$\text{Block Size} = 2^{n-k}$$
 
 ---
 
-## 3. Example: $n = 5$ Statements ($A, B, C, D, E$)
+## 3. Example: $$n = 5$$ Statements ($$A, B, C, D, E$$)
 
-* **Total Rows:** $2^5 = 32$
-* **Block sizes:** $A = 16$, $B = 8$, $C = 4$, $D = 2$, $E = 1$
+* **Total Rows:** $$2^5 = 32$$
+* **Block sizes:** $$A = 16$$, $$B = 8$$, $$C = 4$$, $$D = 2$$, $$E = 1$$
 
-| Row | $A$ | $B$ | $C$ | $D$ | $E$ |
+| Row | $$A$$ | $$B$$ | $$C$$ | $$D$$ | $$E$$ |
 | --- | --- | --- | --- | --- | --- |
 | 1 | T | T | T | T | T |
 | 2 | T | T | T | T | F |

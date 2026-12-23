@@ -122,11 +122,11 @@ Given a truth table's final column, we can always reconstruct a matching logical
 
 Let us first understand how to derive an expression from a truth table:
 
-#### The Truth Table for $A \lor B$
+#### The Truth Table for $$A \lor B$$
 
-Union, in set language, is exactly "or" in logic — an element is in $A \cup B$ if it's in $A$, or in $B$, or both:
+Union, in set language, is exactly "or" in logic — an element is in $$A \cup B$$ if it's in $$A$$, or in $$B$$, or both:
 
-| $A$ | $B$ | $A \lor B$ |
+| $$A$$ | $$B$$ | $$A \lor B$$ |
 |:---:|:---:|:---:|
 | T | T | **T** |
 | T | F | **T** |
@@ -139,33 +139,33 @@ Union, in set language, is exactly "or" in logic — an element is in $A \cup B$
 
 ## Minterm and Maxterm
 
-**Minterm.** For a set of $n$ variables, a **minterm** is an AND-term that includes *every* variable exactly once — either the variable itself or its negation, never both, never left out. Because every variable is forced to take a specific True/False value in a minterm, each minterm corresponds to exactly **one row** of the truth table, and is **True for that one row only, and False everywhere else**.
+**Minterm.** For a set of $$n$$ variables, a **minterm** is an AND-term that includes *every* variable exactly once — either the variable itself or its negation, never both, never left out. Because every variable is forced to take a specific True/False value in a minterm, each minterm corresponds to exactly **one row** of the truth table, and is **True for that one row only, and False everywhere else**.
 
-For two variables $A, B$, there are $2^2 = 4$ possible minterms — one per row:
+For two variables $$A, B$$, there are $$2^2 = 4$$ possible minterms — one per row:
 
-| Row | $A$ | $B$ | Minterm |
+| Row | $$A$$ | $$B$$ | Minterm |
 |:---:|:---:|:---:|:---:|
-| 1 | T | T | $A \land B$ |
-| 2 | T | F | $A \land \neg B$ |
-| 3 | F | T | $\neg A \land B$ |
-| 4 | F | F | $\neg A \land \neg B$ |
+| 1 | T | T | $$A \land B$$ |
+| 2 | T | F | $$A \land \neg B$$ |
+| 3 | F | T | $$\neg A \land B$$ |
+| 4 | F | F | $$\neg A \land \neg B$$ |
 
-Check row 2's minterm, $A \land \neg B$, against the table: it's True only when $A{=}T$ and $B{=}F$ — exactly row 2, and False in the other three rows. That's the defining property of a minterm — it "picks out" one single row and no other.
+Check row 2's minterm, $$A \land \neg B$$, against the table: it's True only when $$A{=}T$$ and $$B{=}F$$ — exactly row 2, and False in the other three rows. That's the defining property of a minterm — it "picks out" one single row and no other.
 
 ---
 
 **Maxterm.** A **maxterm** is the mirror image: an OR-term that includes every variable exactly once — itself or its negation — but built with the *opposite* convention. Because of how OR works, a maxterm is **False for exactly one row, and True everywhere else**.
 
-The same four maxterms for $A, B$:
+The same four maxterms for $$A, B$$:
 
-| Row | $A$ | $B$ | Maxterm |
+| Row | $$A$$ | $$B$$ | Maxterm |
 |:---:|:---:|:---:|:---:|
-| 1 | T | T | $\neg A \lor \neg B$ |
-| 2 | T | F | $\neg A \lor B$ |
-| 3 | F | T | $A \lor \neg B$ |
-| 4 | F | F | $A \lor B$ |
+| 1 | T | T | $$\neg A \lor \neg B$$ |
+| 2 | T | F | $$\neg A \lor B$$ |
+| 3 | F | T | $$A \lor \neg B$$ |
+| 4 | F | F | $$A \lor B$$ |
 
-Check row 4's maxterm, $A \lor B$: it's False only when $A{=}F$ and $B{=}F$ — exactly row 4 — and True in the other three rows.
+Check row 4's maxterm, $$A \lor B$$: it's False only when $$A{=}F$$ and $$B{=}F$$ — exactly row 4 — and True in the other three rows.
 
 ---
 
@@ -173,19 +173,19 @@ Check row 4's maxterm, $A \lor B$: it's False only when $A{=}F$ and $B{=}F$ — 
 
 This is the part that's easy to mix up, so here's the reasoning behind it, not just the rule.
 
-**For a minterm** (built for a *True* row): you want the AND-term to be True *at that row and nowhere else*. AND is True only when every piece is True — so if $A{=}T$ at that row, you keep $A$ (so it can be True there); if $A{=}F$ at that row, you write $\neg A$ instead (so *it* becomes True there). Match the term's truth to the row's actual values.
+**For a minterm** (built for a *True* row): you want the AND-term to be True *at that row and nowhere else*. AND is True only when every piece is True — so if $$A{=}T$$ at that row, you keep $$A$$ (so it can be True there); if $$A{=}F$$ at that row, you write $$\neg A$$ instead (so *it* becomes True there). Match the term's truth to the row's actual values.
 
-**For a maxterm** (built for a *False* row): you want the OR-term to be False *at that row and nowhere else*. OR is False only when *every* piece is False — so if $A{=}T$ at that row, you need a piece that's False when $A$ is True, which is $\neg A$; if $A{=}F$ at that row, you need $A$ itself (False when $A$ is False). So you write the *opposite* of what the row shows — which is exactly why the maxterm convention flips the minterm convention.
+**For a maxterm** (built for a *False* row): you want the OR-term to be False *at that row and nowhere else*. OR is False only when *every* piece is False — so if $$A{=}T$$ at that row, you need a piece that's False when $$A$$ is True, which is $$\neg A$$; if $$A{=}F$$ at that row, you need $$A$$ itself (False when $$A$$ is False). So you write the *opposite* of what the row shows — which is exactly why the maxterm convention flips the minterm convention.
 
 A minterm is "True exactly at its row," built by matching the row; a maxterm is "False exactly at its row," built by mismatching the row — and SOP/POS are just "OR together the minterms for the True rows" and "AND together the maxterms for the False rows," respectively, which is exactly the recipe you've already been using.
 
 **Rule:** OR together one minterm for every row where the output is **True**. In that minterm, write the variable as-is if it's True in that row, or negate it if it's False.
 
-### A Worked Example: $A \lor B$
+### A Worked Example: $$A \lor B$$
 
 Let's apply both definitions to one  table:
 
-| $A$ | $B$ | $A \lor B$ |
+| $$A$$ | $$B$$ | $$A \lor B$$ |
 |:---:|:---:|:---:|
 | T | T | **T** |
 | T | F | **T** |
@@ -196,15 +196,15 @@ Let's apply both definitions to one  table:
 
 $$(A \land B) \lor (A \land \neg B) \lor (\neg A \land B)$$
 
-Each minterm here is doing exactly what the definition says— $A \land B$ is True only at row 1, $A \land \neg B$ is True only at row 2, $\neg A \land B$ is True only at row 3 — so their OR is True at rows 1, 2, and 3, and False at row 4. That matches the table exactly.
+Each minterm here is doing exactly what the definition says— $$A \land B$$ is True only at row 1, $$A \land \neg B$$ is True only at row 2, $$\neg A \land B$$ is True only at row 3 — so their OR is True at rows 1, 2, and 3, and False at row 4. That matches the table exactly.
 
-**Picking out the maxterms (False rows):** only row 4 is False, so there's just one maxterm, built with the flipped convention — since $A{=}F$ and $B{=}F$ at that row, we write both variables as-is (no negation):
+**Picking out the maxterms (False rows):** only row 4 is False, so there's just one maxterm, built with the flipped convention — since $$A{=}F$$ and $$B{=}F$$ at that row, we write both variables as-is (no negation):
 
 $$A \lor B$$
 
-This single maxterm is False only at row 4 (where $A{=}F$ and $B{=}F$) and True everywhere else — again matching the table exactly, and in this case handing us back the original expression with no simplification needed at all.
+This single maxterm is False only at row 4 (where $$A{=}F$$ and $$B{=}F$$) and True everywhere else — again matching the table exactly, and in this case handing us back the original expression with no simplification needed at all.
 
-We can simplify this using the laws we already have — $(A\land B)\lor(A\land\neg B) \equiv A$ (Distributive + Negation + Identity), then $A \lor (\neg A\land B) \equiv A\lor B$ (the same pattern from A22 in the last set) — which correctly lands us back at $A \lor B$. 
+We can simplify this using the laws we already have — $$(A\land B)\lor(A\land\neg B) \equiv A$$ (Distributive + Negation + Identity), then $$A \lor (\neg A\land B) \equiv A\lor B$$ (the same pattern from A22 in the last set) — which correctly lands us back at $$A \lor B$$. 
 
 We can confirm the sam eusing truth table.
 

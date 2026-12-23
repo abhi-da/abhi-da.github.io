@@ -122,7 +122,7 @@ Most economics and energy-economics PhDs at IGIDR use the three-essays model.
 
 The source is the UGC (Promotion of Academic Integrity and Prevention of Plagiarism in Higher Educational Institutions) Regulations, 2018. Quotations, properly cited material, generic terms, standard symbols and equations, and the bibliography are excluded before the percentage is computed (Section 1.1).
 
-**Numerical illustration.** A thesis of 80,000 words in which 6,400 words match other sources after exclusions has similarity $6400/80000=8\%$, which is Level 0. If 24,000 words matched, similarity would be $30\%$, Level 1. If 52,000 matched, similarity would be $65\%$, Level 3.
+**Numerical illustration.** A thesis of 80,000 words in which 6,400 words match other sources after exclusions has similarity $$6400/80000=8\%$$, which is Level 0. If 24,000 words matched, similarity would be $$30\%$$, Level 1. If 52,000 matched, similarity would be $$65\%$$, Level 3.
 
 ## Summary
 

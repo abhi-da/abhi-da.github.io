@@ -83,15 +83,15 @@ The Theorem says:
 Let $$X \subseteq \mathbb{R}$$ be non-empty and bounded.
 Then, $$M_X^* = \sup X$$ iff:
 
-1. $$M_X^*$$ is an upper bound of $$X$$.
-2. $$\forall \varepsilon > 0, \exists x' \in X$$, $$M_X^* - \varepsilon < x' \le M_X^*$$.
+1. &#8203;$$M_X^*$$ is an upper bound of $$X$$.
+2. &#8203;$$\forall \varepsilon > 0, \exists x' \in X$$, $$M_X^* - \varepsilon < x' \le M_X^*$$.
 
 Before beginning with the proof, let's get back to the definitions of Supremum, upper bound, and bounded set.
 
 * **Bounded Set:** A set $$X$$ is bounded if there is a real $$M > 0$$ such that $$\forall x \in X$$, $$\vert{}x\vert{} < M$$.
 * **Upper Bound:** A set $$X$$ is said to be bounded above, if there exists a real $$\beta$$ such that $$x \le \beta$$ for every $$x \in X$$, and we call $$\beta$$ an upper bound of $$X$$.
 * **Least Upper Bound (Supremum):** Suppose $$E$$ is bounded above, and there exists an $$\alpha$$ with the following properties:
-1. $$\alpha$$ is an upper bound of $$X$$.
+1. &#8203;$$\alpha$$ is an upper bound of $$X$$.
 2. If $$\gamma < \alpha$$, then $$\gamma$$ is not an upper bound of $$X$$.
 
 
@@ -158,8 +158,8 @@ We must prove both directions of the "if and only if" statement: $$(A \implies B
 **Assumption ($$A$$):** Let $$M_X^* = \sup X$$.
 **To Show ($$B$$):**
 
-1. $$M_X^*$$ is an upper bound of $$X$$.
-2. $$\forall \varepsilon > 0, \exists x' \in X$$ such that $$M_X^* - \varepsilon < x' \le M_X^*$$.
+1. &#8203;$$M_X^*$$ is an upper bound of $$X$$.
+2. &#8203;$$\forall \varepsilon > 0, \exists x' \in X$$ such that $$M_X^* - \varepsilon < x' \le M_X^*$$.
 
 * **Proof of Condition 1:**
 By definition, the supremum of a set is its least upper bound, which inherently means $$M_X^*$$ is an upper bound of $$X$$. Thus, condition (1) holds automatically.
@@ -192,8 +192,8 @@ This completes the proof of Part 1.
 
 **Assumption ($$B$$):**
 
-1. $$M_X^*$$ is an upper bound of $$X$$.
-2. $$\forall \varepsilon > 0, \exists x' \in X$$, $$M_X^* - \varepsilon < x' \le M_X^*$$.
+1. &#8203;$$M_X^*$$ is an upper bound of $$X$$.
+2. &#8203;$$\forall \varepsilon > 0, \exists x' \in X$$, $$M_X^* - \varepsilon < x' \le M_X^*$$.
 
 **To Show ($$A$$):** $$M_X^* = \sup X$$.
 
@@ -234,13 +234,13 @@ $$\sim A \implies \sim B$$
 
 Where **Statement $$A$$** is $$M_X^* = \sup X$$, and **Statement $$B$$** is the conjunction of conditions (1) and (2):
 
-1. $$M_X^*$$is an upper bound of $$X$$.
-2. $$\forall \varepsilon > 0, \exists x' \in X$$, $$M_X^* - \varepsilon < x' \le M_X^*$$.
+1. &#8203;$$M_X^*$$is an upper bound of $$X$$.
+2. &#8203;$$\forall \varepsilon > 0, \exists x' \in X$$, $$M_X^* - \varepsilon < x' \le M_X^*$$.
 
 By De Morgan's Laws, the negation ($$\sim B$$) is an **"OR"** statement:
 
-1. $$M_X^*$$ is **not** an upper bound of $$X$$, **OR**
-2. $$\exists \varepsilon > 0, \forall x' \in X$, $x' \le M_X^* - \varepsilon$$.
+1. &#8203;$$M_X^*$$ is **not** an upper bound of $$X$$, **OR**
+2. &#8203;$$\exists \varepsilon > 0, \forall x' \in X$, $x' \le M_X^* - \varepsilon$$.
 
 We assume $$\sim A$$ ($$M_X^* \neq \sup X$$) and show that it forces $$\sim B$$ to be true by two distinct cases.
 

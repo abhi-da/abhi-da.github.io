@@ -30,7 +30,7 @@ One piece of arithmetic is used without derivation: allocating a fixed time amon
 
 $$t_s=w_s\,T,\qquad\sum_sw_s=1$$
 
-$T$ is the total slot in minutes, $s$ labels a section of the talk, $w_s$ is its share of the time (between 0 and 1), and $t_s$ is the minutes it receives. The shares must add to one, otherwise the plan over- or under-fills the slot. Used in Section 3.1.
+&#8203;$$T$$ is the total slot in minutes, $$s$$ labels a section of the talk, $$w_s$$ is its share of the time (between 0 and 1), and $$t_s$$ is the minutes it receives. The shares must add to one, otherwise the plan over- or under-fills the slot. Used in Section 3.1.
 
 ## 2 Three Kinds of Talk
 
@@ -54,14 +54,14 @@ A rough split is 20% motivation, 15% data, 30% identification and results, 15% r
 
 | Line | Justification |
 | --- | --- |
-| $0.20+0.15+0.30+0.15+0.20=1.00$ | The shares add to one (Section 1.1) |
-| $T=30$ minutes | A conference slot |
-| Motivation: $0.20\times30=6$ minutes | $t_s=w_sT$ |
-| Data: $0.15\times30=4.5$ minutes | $t_s=w_sT$ |
-| Identification and results: $0.30\times30=9$ minutes | $t_s=w_sT$ |
-| Robustness: $0.15\times30=4.5$ minutes | $t_s=w_sT$ |
-| Conclusion and discussion: $0.20\times30=6$ minutes | $t_s=w_sT$ |
-| $6+4.5+9+4.5+6=30$ minutes | Check: the minutes add to $T$ |
+| $$0.20+0.15+0.30+0.15+0.20=1.00$$ | The shares add to one (Section 1.1) |
+| $$T=30$$ minutes | A conference slot |
+| Motivation: $$0.20\times30=6$$ minutes | $$t_s=w_sT$$ |
+| Data: $$0.15\times30=4.5$$ minutes | $$t_s=w_sT$$ |
+| Identification and results: $$0.30\times30=9$$ minutes | $$t_s=w_sT$$ |
+| Robustness: $$0.15\times30=4.5$$ minutes | $$t_s=w_sT$$ |
+| Conclusion and discussion: $$0.20\times30=6$$ minutes | $$t_s=w_sT$$ |
+| $$6+4.5+9+4.5+6=30$$ minutes | Check: the minutes add to $$T$$ |
 
 > **Intuition.** Fixing the minutes in advance turns "how much should I say about the data?" into a decision made once, before building any slide.
 

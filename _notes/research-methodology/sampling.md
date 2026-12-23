@@ -31,35 +31,35 @@ Each entry gives a result used later without derivation, its meaning, and the se
 
 $$\operatorname{Var}(aX)=a^2\operatorname{Var}(X),\qquad \operatorname{Var}(X_1+\cdots+X_n)=\sum_{i=1}^n\operatorname{Var}(X_i)\ \text{(independent }X_i\text{)}$$
 
-$a$ is a constant, $X_i$ is the $i$-th observation and $n$ is the number of observations. Multiplying a variable by $a$ multiplies its variance by $a^2$. Variances of independent variables add. Used in Section 8.
+&#8203;$$a$$ is a constant, $$X_i$$ is the $$i$$-th observation and $$n$$ is the number of observations. Multiplying a variable by $$a$$ multiplies its variance by $$a^2$$. Variances of independent variables add. Used in Section 8.
 
 ### 1.2 Standardisation and the normal distribution
 
 $$Z=\frac{X-\mu}{\sigma}\sim N(0,1)\ \text{when }X\sim N(\mu,\sigma^2)$$
 
-$\mu$ is the mean and $\sigma$ the standard deviation. Used in Section 8.
+&#8203;$$\mu$$ is the mean and $$\sigma$$ the standard deviation. Used in Section 8.
 
 ### 1.3 The Central Limit Theorem
 
-For independent observations with mean $\mu$ and variance $\sigma^2$, the sample mean $\bar x$ is approximately $N(\mu,\sigma^2/n)$ when $n$ is large, whatever the population's shape. Used in Section 8.
+For independent observations with mean $$\mu$$ and variance $$\sigma^2$$, the sample mean $$\bar x$$ is approximately $$N(\mu,\sigma^2/n)$$ when $$n$$ is large, whatever the population's shape. Used in Section 8.
 
 ### 1.4 Critical value of the standard normal
 
 $$P(-z\le Z\le z)=1-\alpha,\qquad z=1.645,\ 1.960,\ 2.576\ \text{for confidence levels }90\%,\ 95\%,\ 99\%$$
 
-$\alpha$ is the total probability in the two tails, and $1-\alpha$ is the confidence level. Used in Section 8.
+&#8203;$$\alpha$$ is the total probability in the two tails, and $$1-\alpha$$ is the confidence level. Used in Section 8.
 
 ### 1.5 Finite population correction
 
 $$\operatorname{Var}(\bar x)=\frac{\sigma^2}{n}\cdot\frac{N-n}{N-1}\quad\text{for sampling without replacement}$$
 
-$N$ is the population size. This result is derived in the Classical Parametric Tests note, Section 3.2. Used in Section 8.5.
+$$N$$ is the population size. This result is derived in the Classical Parametric Tests note, Section 3.2. Used in Section 8.5.
 
 ### 1.6 Sampling interval
 
 $$k=\frac{N}{n}$$
 
-In systematic sampling, one unit in every $k$ is taken after a random start. Used in Section 7.
+In systematic sampling, one unit in every $$k$$ is taken after a random start. Used in Section 7.
 
 
 
@@ -144,87 +144,87 @@ Sample size depends on the purpose of the study, the accuracy required and the b
 
 Three quantities are fixed before the formula is applied.
 
-- **Confidence level** $1-\alpha$ (usually 95% or 99%): how often the interval procedure captures the true mean over repeated samples.
-- **Margin of error** $E$, in the units of the variable: the largest tolerated distance between the sample mean and the population mean.
-- **Population standard deviation** $\sigma$, in the units of the variable: how much the variable varies across units.
+- **Confidence level** $$1-\alpha$$ (usually 95% or 99%): how often the interval procedure captures the true mean over repeated samples.
+- **Margin of error** $$E$$, in the units of the variable: the largest tolerated distance between the sample mean and the population mean.
+- **Population standard deviation** $$\sigma$$, in the units of the variable: how much the variable varies across units.
 
-$z$ is the standard normal value that leaves $\alpha/2$ in each tail (Section 1.4). $\bar x$ is the sample mean and $\mu$ the population mean.
+&#8203;$$z$$ is the standard normal value that leaves $$\alpha/2$$ in each tail (Section 1.4). $$\bar x$$ is the sample mean and $$\mu$$ the population mean.
 
 ### 8.2 Derivation
 
 | Line | Justification |
 | --- | --- |
-| $\operatorname{Var}(\bar x)=\dfrac1{n^2}\displaystyle\sum_{i=1}^n\operatorname{Var}(x_i)\qquad(8.1)$ | $\bar x=\frac1n\sum x_i$; scaling by $1/n$ multiplies the variance by $1/n^2$ (Section 1.1) |
-| $\operatorname{Var}(\bar x)=\dfrac{n\sigma^2}{n^2}=\dfrac{\sigma^2}{n}\qquad(8.2)$ | Each $x_i$ has variance $\sigma^2$; the $n$ equal terms add |
-| $\text{SE}=\dfrac{\sigma}{\sqrt n}\qquad(8.3)$ | The standard error is the square root of (8.2) |
-| $Z=\dfrac{\bar x-\mu}{\sigma/\sqrt n}\qquad(8.4)$ | Standardise $\bar x$, which is approximately normal (Sections 1.2 and 1.3) |
-| $P\!\left(\left|\dfrac{\bar x-\mu}{\sigma/\sqrt n}\right|\le z\right)=1-\alpha\qquad(8.5)$ | Definition of $z$ (Section 1.4) |
-| $P\!\left(|\bar x-\mu|\le z\dfrac{\sigma}{\sqrt n}\right)=1-\alpha\qquad(8.6)$ | Multiply the inequality inside (8.5) by the positive number $\sigma/\sqrt n$ |
-| $E=z\dfrac{\sigma}{\sqrt n}\qquad(8.7)$ | Define the margin of error as the bound in (8.6) |
-| $\sqrt n=\dfrac{z\sigma}{E}\qquad(8.8)$ | Solve (8.7) for $\sqrt n$; $E>0$ and $\sigma>0$ |
-| $n=\dfrac{z^2\sigma^2}{E^2}\qquad(8.9)$ | Square both sides of (8.8); both sides are positive, so squaring preserves the equation |
+| $$\operatorname{Var}(\bar x)=\dfrac1{n^2}\displaystyle\sum_{i=1}^n\operatorname{Var}(x_i)\qquad(8.1)$$ | $$\bar x=\frac1n\sum x_i$$; scaling by $$1/n$$ multiplies the variance by $$1/n^2$$ (Section 1.1) |
+| $$\operatorname{Var}(\bar x)=\dfrac{n\sigma^2}{n^2}=\dfrac{\sigma^2}{n}\qquad(8.2)$$ | Each $$x_i$$ has variance $$\sigma^2$$; the $$n$$ equal terms add |
+| $$\text{SE}=\dfrac{\sigma}{\sqrt n}\qquad(8.3)$$ | The standard error is the square root of (8.2) |
+| $$Z=\dfrac{\bar x-\mu}{\sigma/\sqrt n}\qquad(8.4)$$ | Standardise $$\bar x$$, which is approximately normal (Sections 1.2 and 1.3) |
+| $$P\!\left(\left\vert \dfrac{\bar x-\mu}{\sigma/\sqrt n}\right\vert \le z\right)=1-\alpha\qquad(8.5)$$ | Definition of $$z$$ (Section 1.4) |
+| $$P\!\left(\vert \bar x-\mu\vert \le z\dfrac{\sigma}{\sqrt n}\right)=1-\alpha\qquad(8.6)$$ | Multiply the inequality inside (8.5) by the positive number $$\sigma/\sqrt n$$ |
+| $$E=z\dfrac{\sigma}{\sqrt n}\qquad(8.7)$$ | Define the margin of error as the bound in (8.6) |
+| $$\sqrt n=\dfrac{z\sigma}{E}\qquad(8.8)$$ | Solve (8.7) for $$\sqrt n$$; $$E>0$$ and $$\sigma>0$$ |
+| $$n=\dfrac{z^2\sigma^2}{E^2}\qquad(8.9)$$ | Square both sides of (8.8); both sides are positive, so squaring preserves the equation |
 
-Because $n$ must be a whole number of units and a smaller $n$ would give a margin larger than $E$, the value from (8.9) is **rounded up**.
+Because $$n$$ must be a whole number of units and a smaller $$n$$ would give a margin larger than $$E$$, the value from (8.9) is **rounded up**.
 
 ### 8.3 Worked example and check
 
-Estimate the average age of a class within $\pm0.5$ years at 95% confidence when $\sigma=2$ years.
+Estimate the average age of a class within $$\pm0.5$$ years at 95% confidence when $$\sigma=2$$ years.
 
 | Line | Justification |
 | --- | --- |
-| $z=1.96$ | 95% confidence (Section 1.4) |
-| $n=\dfrac{(1.96)^2(2)^2}{(0.5)^2}$ | Equation (8.9) |
-| $n=\dfrac{3.8416\times4}{0.25}=61.46$ | Arithmetic |
-| $n=62$ | Round up |
+| $$z=1.96$$ | 95% confidence (Section 1.4) |
+| $$n=\dfrac{(1.96)^2(2)^2}{(0.5)^2}$$ | Equation (8.9) |
+| $$n=\dfrac{3.8416\times4}{0.25}=61.46$$ | Arithmetic |
+| $$n=62$$ | Round up |
 
-Check by substituting back into (8.7). With $n=62$: $E=1.96(2)/\sqrt{62}=0.4979\le0.5$, so the requirement is met. With $n=61$: $E=1.96(2)/\sqrt{61}=0.5019>0.5$, so it is not. Rounding up is therefore necessary.
+Check by substituting back into (8.7). With $$n=62$$: $$E=1.96(2)/\sqrt{62}=0.4979\le0.5$$, so the requirement is met. With $$n=61$$: $$E=1.96(2)/\sqrt{61}=0.5019>0.5$$, so it is not. Rounding up is therefore necessary.
 
-> **Intuition.** Accuracy improves with the square root of the sample size, not with the size itself. Equation (8.9) shows that halving $E$ multiplies $n$ by four, and doubling $\sigma$ multiplies $n$ by four. If $\sigma\to0$ every unit is identical and one observation suffices, which (8.9) reflects by giving $n\to0$ (in practice at least one unit is needed).
+> **Intuition.** Accuracy improves with the square root of the sample size, not with the size itself. Equation (8.9) shows that halving $$E$$ multiplies $$n$$ by four, and doubling $$\sigma$$ multiplies $$n$$ by four. If $$\sigma\to0$$ every unit is identical and one observation suffices, which (8.9) reflects by giving $$n\to0$$ (in practice at least one unit is needed).
 
-> **Remark.** The formula gives the number of units from which data are successfully collected. If a response rate below 100% is expected, the number approached must be larger: divide $n$ by the expected response rate.
+> **Remark.** The formula gives the number of units from which data are successfully collected. If a response rate below 100% is expected, the number approached must be larger: divide $$n$$ by the expected response rate.
 
 ### 8.4 When the population standard deviation is unknown
 
-Equation (8.9) needs $\sigma$ before any data exist. The assumption has four plain alternatives, and each supplies a number to place in (8.9).
+Equation (8.9) needs $$\sigma$$ before any data exist. The assumption has four plain alternatives, and each supplies a number to place in (8.9).
 
 1. An educated guess based on the plausible range of the variable.
 2. The judgement of a subject expert.
 3. The value reported by earlier, similar studies.
-4. A pilot study of a small sample, whose sample standard deviation $s$ replaces $\sigma$.
+4. A pilot study of a small sample, whose sample standard deviation $$s$$ replaces $$\sigma$$.
 
-**Do the results change?** The formula is unchanged, but its input is now an estimate $\hat\sigma$. Let $\hat\sigma=c\sigma$, where $c$ is the ratio of the estimate to the truth. Then:
+**Do the results change?** The formula is unchanged, but its input is now an estimate $$\hat\sigma$$. Let $$\hat\sigma=c\sigma$$, where $$c$$ is the ratio of the estimate to the truth. Then:
 
 | Line | Justification |
 | --- | --- |
-| $n_{\text{used}}=\dfrac{z^2(c\sigma)^2}{E^2}\qquad(8.10)$ | Equation (8.9) with $\hat\sigma=c\sigma$ |
-| $n_{\text{used}}=c^2\,n_{\text{needed}}\qquad(8.11)$ | Factor $c^2$ out of (8.10); the remaining factor is (8.9) |
-| $E_{\text{achieved}}=z\dfrac{\sigma}{\sqrt{n_{\text{used}}}}=\dfrac{E}{c}\qquad(8.12)$ | Substitute (8.11) into (8.7): $\sqrt{n_{\text{used}}}=c\,z\sigma/E$ |
+| $$n_{\text{used}}=\dfrac{z^2(c\sigma)^2}{E^2}\qquad(8.10)$$ | Equation (8.9) with $$\hat\sigma=c\sigma$$ |
+| $$n_{\text{used}}=c^2\,n_{\text{needed}}\qquad(8.11)$$ | Factor $$c^2$$ out of (8.10); the remaining factor is (8.9) |
+| $$E_{\text{achieved}}=z\dfrac{\sigma}{\sqrt{n_{\text{used}}}}=\dfrac{E}{c}\qquad(8.12)$$ | Substitute (8.11) into (8.7): $$\sqrt{n_{\text{used}}}=c\,z\sigma/E$$ |
 
-An underestimate ($c<1$) gives a sample that is too small and a margin of error $E/c$ larger than planned. For example, $c=0.8$ turns a planned margin of 0.5 into $0.625$. An overestimate ($c>1$) wastes resources but meets the target. A cautious guess is therefore the safer error.
+An underestimate ($$c<1$$) gives a sample that is too small and a margin of error $$E/c$$ larger than planned. For example, $$c=0.8$$ turns a planned margin of 0.5 into $$0.625$$. An overestimate ($$c>1$$) wastes resources but meets the target. A cautious guess is therefore the safer error.
 
 ### 8.5 When sampling without replacement from a small population
 
-The derivation above treats the observations as independent, which holds for sampling with replacement or from a very large population. With $N$ units and no replacement, the variance of $\bar x$ is multiplied by $(N-n)/(N-1)$ (Section 1.5). Let $n_0$ be the value from (8.9).
+The derivation above treats the observations as independent, which holds for sampling with replacement or from a very large population. With $$N$$ units and no replacement, the variance of $$\bar x$$ is multiplied by $$(N-n)/(N-1)$$ (Section 1.5). Let $$n_0$$ be the value from (8.9).
 
 | Line | Justification |
 | --- | --- |
-| $E^2=\dfrac{z^2\sigma^2}{n}\cdot\dfrac{N-n}{N-1}\qquad(8.13)$ | Square (8.7) after replacing $\sigma^2/n$ by the corrected variance (Section 1.5) |
-| $nE^2(N-1)=z^2\sigma^2(N-n)\qquad(8.14)$ | Multiply (8.13) by $n(N-1)$ |
-| $n\left[E^2(N-1)+z^2\sigma^2\right]=z^2\sigma^2N\qquad(8.15)$ | Collect the terms in $n$ |
-| $n=\dfrac{N\,z^2\sigma^2}{E^2(N-1)+z^2\sigma^2}\qquad(8.16)$ | Divide by the bracket |
-| $n=\dfrac{N\,n_0}{N-1+n_0}\qquad(8.17)$ | Divide numerator and denominator of (8.16) by $E^2$ and use $n_0=z^2\sigma^2/E^2$ |
+| $$E^2=\dfrac{z^2\sigma^2}{n}\cdot\dfrac{N-n}{N-1}\qquad(8.13)$$ | Square (8.7) after replacing $$\sigma^2/n$$ by the corrected variance (Section 1.5) |
+| $$nE^2(N-1)=z^2\sigma^2(N-n)\qquad(8.14)$$ | Multiply (8.13) by $$n(N-1)$$ |
+| $$n\left[E^2(N-1)+z^2\sigma^2\right]=z^2\sigma^2N\qquad(8.15)$$ | Collect the terms in $$n$$ |
+| $$n=\dfrac{N\,z^2\sigma^2}{E^2(N-1)+z^2\sigma^2}\qquad(8.16)$$ | Divide by the bracket |
+| $$n=\dfrac{N\,n_0}{N-1+n_0}\qquad(8.17)$$ | Divide numerator and denominator of (8.16) by $$E^2$$ and use $$n_0=z^2\sigma^2/E^2$$ |
 
-**Check with limiting cases.** As $N\to\infty$, (8.17) gives $n\to n_0$. As $n_0\to\infty$, it gives $n\to N$, so the sample never exceeds the population. For $N=100$ and $n_0=61.46$: $n=100(61.46)/(99+61.46)=38.3$, rounded up to 39.
+**Check with limiting cases.** As $$N\to\infty$$, (8.17) gives $$n\to n_0$$. As $$n_0\to\infty$$, it gives $$n\to N$$, so the sample never exceeds the population. For $$N=100$$ and $$n_0=61.46$$: $$n=100(61.46)/(99+61.46)=38.3$$, rounded up to 39.
 
 > **Intuition.** In a small population each unit sampled removes uncertainty about the rest, so fewer units are needed.
 
 ### 8.6 Estimating a proportion
 
-When the quantity of interest is a share $p$ of units with some attribute, the variance of one unit's indicator (1 if it has the attribute, 0 otherwise) is $p(1-p)$. Replacing $\sigma^2$ in (8.9):
+When the quantity of interest is a share $$p$$ of units with some attribute, the variance of one unit's indicator (1 if it has the attribute, 0 otherwise) is $$p(1-p)$$. Replacing $$\sigma^2$$ in (8.9):
 
 $$n=\frac{z^2\,p(1-p)}{E^2}\qquad(8.18)$$
 
-$p(1-p)$ is largest at $p=0.5$, where it equals $0.25$. Using $p=0.5$ when $p$ is unknown gives the largest, and therefore safe, sample size. For 95% confidence and a margin of $E=0.05$: $n=(1.96)^2(0.25)/(0.05)^2=384.16$, rounded up to 385.
+&#8203;$$p(1-p)$$ is largest at $$p=0.5$$, where it equals $$0.25$$. Using $$p=0.5$$ when $$p$$ is unknown gives the largest, and therefore safe, sample size. For 95% confidence and a margin of $$E=0.05$$: $$n=(1.96)^2(0.25)/(0.05)^2=384.16$$, rounded up to 385.
 
 > **Remark.** The sample size formulas apply to probability samples. They do not make a convenience sample representative.
 
@@ -243,4 +243,4 @@ $p(1-p)$ is largest at $p=0.5$, where it equals $0.25$. Using $p=0.5$ when $p$ i
 
 ## Summary
 
-Sampling selects units from a population so that conclusions can be drawn about it. Probability designs give every unit a known chance of selection and allow statistical inference; non-probability designs do not. For a mean, the sample size that achieves a margin of error $E$ at confidence level $z$ is $n=z^2\sigma^2/E^2$, rounded up; an underestimate of $\sigma$ by the factor $c$ inflates the margin to $E/c$. A finite population reduces the requirement to $n=Nn_0/(N-1+n_0)$, and for a proportion the safe choice is $p=0.5$. Qualitative sampling is purposive and stops at saturation.
+Sampling selects units from a population so that conclusions can be drawn about it. Probability designs give every unit a known chance of selection and allow statistical inference; non-probability designs do not. For a mean, the sample size that achieves a margin of error $$E$$ at confidence level $$z$$ is $$n=z^2\sigma^2/E^2$$, rounded up; an underestimate of $$\sigma$$ by the factor $$c$$ inflates the margin to $$E/c$$. A finite population reduces the requirement to $$n=Nn_0/(N-1+n_0)$$, and for a proportion the safe choice is $$p=0.5$$. Qualitative sampling is purposive and stops at saturation.

@@ -29,31 +29,31 @@ Each entry gives a result used later without derivation, its meaning, and the se
 
 $$E(\bar x)=\mu,\qquad\operatorname{Var}(\bar x)=\frac{\sigma^2}{n}$$
 
-$\bar x$ is the sample mean, $\mu$ and $\sigma^2$ are the population mean and variance, and $n$ is the sample size. The standard deviation of $\bar x$, $\sigma/\sqrt n$, is called the standard error. Derived in the Sampling note, Section 8.2. Used in Sections 5 and 6.
+&#8203;$$\bar x$$ is the sample mean, $$\mu$$ and $$\sigma^2$$ are the population mean and variance, and $$n$$ is the sample size. The standard deviation of $$\bar x$$, $$\sigma/\sqrt n$$, is called the standard error. Derived in the Sampling note, Section 8.2. Used in Sections 5 and 6.
 
 ### 1.2 The standard normal distribution
 
 $$Z=\frac{\bar x-\mu}{\sigma/\sqrt n}\sim N(0,1)$$
 
-$\Phi(z)=P(Z\le z)$ denotes its cumulative distribution function, and $z_\alpha$ the value with $P(Z>z_\alpha)=\alpha$. The values used here are $z_{0.05}=1.645$, $z_{0.025}=1.960$ and $z_{0.20}=0.842$. Because the distribution is symmetric, $\Phi(-z)=1-\Phi(z)$. Used in Sections 5 and 6.
+&#8203;$$\Phi(z)=P(Z\le z)$$ denotes its cumulative distribution function, and $$z_\alpha$$ the value with $$P(Z>z_\alpha)=\alpha$$. The values used here are $$z_{0.05}=1.645$$, $$z_{0.025}=1.960$$ and $$z_{0.20}=0.842$$. Because the distribution is symmetric, $$\Phi(-z)=1-\Phi(z)$$. Used in Sections 5 and 6.
 
 ### 1.3 Skewness and kurtosis
 
 $$S=\frac{m_3}{m_2^{3/2}},\qquad K=\frac{m_4}{m_2^{2}},\qquad m_j=\frac1n\sum_{i=1}^n(x_i-\bar x)^j$$
 
-$m_j$ is the $j$-th central moment of the sample. Skewness $S$ measures asymmetry and kurtosis $K$ measures tail weight. A normal distribution has $S=0$ and $K=3$. Used in Section 7.
+&#8203;$$m_j$$ is the $$j$$-th central moment of the sample. Skewness $$S$$ measures asymmetry and kurtosis $$K$$ measures tail weight. A normal distribution has $$S=0$$ and $$K=3$$. Used in Section 7.
 
 ### 1.4 Distribution of the sample skewness and kurtosis under normality
 
 $$\operatorname{Var}(S)\approx\frac6n,\qquad\operatorname{Var}(K)\approx\frac{24}{n},\qquad E(S)=0,\quad E(K)\approx3$$
 
-These are large-sample results for a normal population, and $S$ and $K$ are approximately uncorrelated. Used in Section 7.
+These are large-sample results for a normal population, and $$S$$ and $$K$$ are approximately uncorrelated. Used in Section 7.
 
 ### 1.5 The chi-square distribution
 
 $$Z_1^2+\cdots+Z_k^2\sim\chi^2_k,\qquad P(\chi^2_2>x)=e^{-x/2}$$
 
-The sum of $k$ independent squared standard normal variables has a chi-square distribution with $k$ degrees of freedom. For two degrees of freedom the upper tail has the closed form shown. Used in Section 7.
+The sum of $$k$$ independent squared standard normal variables has a chi-square distribution with $$k$$ degrees of freedom. For two degrees of freedom the upper tail has the closed form shown. Used in Section 7.
 
 
 
@@ -110,7 +110,7 @@ A hypothesis is a precise, testable statement predicting a relationship between 
 | Accept (do not reject) H0 | Correct decision | **Type II error** (probability β) |
 | Reject H0 | **Type I error** (probability α, the level of significance) | Correct decision |
 
-Plain meaning: a Type I error is a false alarm (you claim an effect that is not there); a Type II error is a miss (you fail to detect a real effect). **Remark.** Statistical power is $1-\beta$, the probability of correctly detecting a real effect. It is not $\beta$ itself, which is the probability of a Type II error.
+Plain meaning: a Type I error is a false alarm (you claim an effect that is not there); a Type II error is a miss (you fail to detect a real effect). **Remark.** Statistical power is $$1-\beta$$, the probability of correctly detecting a real effect. It is not $$\beta$$ itself, which is the probability of a Type II error.
 
 ### 3.3 Six steps of hypothesis testing
 
@@ -205,97 +205,97 @@ Here S is skewness (0 for a normal curve), K is kurtosis (3 for a normal curve),
 
 ## 5 Error Probabilities and Power
 
-Section 3.2 defines the two errors. This section calculates their probabilities for a test of a mean with known $\sigma$.
+Section 3.2 defines the two errors. This section calculates their probabilities for a test of a mean with known $$\sigma$$.
 
-$\mu_0$ is the mean under $H_0$, $\mu_1>\mu_0$ is a specific mean under $H_1$, $\delta=\mu_1-\mu_0$ is the true effect, and $c$ is the critical value of $\bar x$ above which $H_0$ is rejected. The test is right-tailed.
+&#8203;$$\mu_0$$ is the mean under $$H_0$$, $$\mu_1>\mu_0$$ is a specific mean under $$H_1$$, $$\delta=\mu_1-\mu_0$$ is the true effect, and $$c$$ is the critical value of $$\bar x$$ above which $$H_0$$ is rejected. The test is right-tailed.
 
 ### 5.1 Derivation
 
 | Line | Justification |
 | --- | --- |
-| $c=\mu_0+z_\alpha\dfrac{\sigma}{\sqrt n}\qquad(5.1)$ | Reject when $Z>z_\alpha$; solve $\dfrac{c-\mu_0}{\sigma/\sqrt n}=z_\alpha$ for $c$ (Section 1.2) |
-| $P(\text{Type I error})=P(\bar x>c\mid\mu_0)=\alpha\qquad(5.2)$ | By construction of (5.1), the upper-tail area beyond $c$ under $H_0$ is $\alpha$ |
-| $\beta=P(\bar x\le c\mid\mu_1)\qquad(5.3)$ | Type II error: failing to reject when the true mean is $\mu_1$ |
-| $\beta=P\!\left(Z\le\dfrac{c-\mu_1}{\sigma/\sqrt n}\right)\qquad(5.4)$ | Under $\mu_1$, $\bar x$ has mean $\mu_1$ and standard error $\sigma/\sqrt n$; standardise (Section 1.1) |
-| $\dfrac{c-\mu_1}{\sigma/\sqrt n}=z_\alpha-\dfrac{\delta\sqrt n}{\sigma}\qquad(5.5)$ | Substitute (5.1) and $\mu_0-\mu_1=-\delta$ |
-| $\beta=\Phi\!\left(z_\alpha-\dfrac{\delta\sqrt n}{\sigma}\right)\qquad(5.6)$ | Combine (5.4) and (5.5) |
-| $\text{Power}=1-\beta=\Phi\!\left(\dfrac{\delta\sqrt n}{\sigma}-z_\alpha\right)\qquad(5.7)$ | Use $1-\Phi(x)=\Phi(-x)$ (Section 1.2) |
+| $$c=\mu_0+z_\alpha\dfrac{\sigma}{\sqrt n}\qquad(5.1)$$ | Reject when $$Z>z_\alpha$$; solve $$\dfrac{c-\mu_0}{\sigma/\sqrt n}=z_\alpha$$ for $$c$$ (Section 1.2) |
+| $$P(\text{Type I error})=P(\bar x>c\mid\mu_0)=\alpha\qquad(5.2)$$ | By construction of (5.1), the upper-tail area beyond $$c$$ under $$H_0$$ is $$\alpha$$ |
+| $$\beta=P(\bar x\le c\mid\mu_1)\qquad(5.3)$$ | Type II error: failing to reject when the true mean is $$\mu_1$$ |
+| $$\beta=P\!\left(Z\le\dfrac{c-\mu_1}{\sigma/\sqrt n}\right)\qquad(5.4)$$ | Under $$\mu_1$$, $$\bar x$$ has mean $$\mu_1$$ and standard error $$\sigma/\sqrt n$$; standardise (Section 1.1) |
+| $$\dfrac{c-\mu_1}{\sigma/\sqrt n}=z_\alpha-\dfrac{\delta\sqrt n}{\sigma}\qquad(5.5)$$ | Substitute (5.1) and $$\mu_0-\mu_1=-\delta$$ |
+| $$\beta=\Phi\!\left(z_\alpha-\dfrac{\delta\sqrt n}{\sigma}\right)\qquad(5.6)$$ | Combine (5.4) and (5.5) |
+| $$\text{Power}=1-\beta=\Phi\!\left(\dfrac{\delta\sqrt n}{\sigma}-z_\alpha\right)\qquad(5.7)$$ | Use $$1-\Phi(x)=\Phi(-x)$$ (Section 1.2) |
 
 ### 5.2 Numerical check
 
-Let $\mu_0=100$, $\mu_1=106$, $\sigma=15$, $n=36$ and $\alpha=0.05$.
+Let $$\mu_0=100$$, $$\mu_1=106$$, $$\sigma=15$$, $$n=36$$ and $$\alpha=0.05$$.
 
 | Line | Justification |
 | --- | --- |
-| $\sigma/\sqrt n=15/6=2.5$ | Standard error |
-| $c=100+1.645(2.5)=104.11$ | Equation (5.1) |
-| $\delta\sqrt n/\sigma=6/2.5=2.4$ | Standardised effect |
-| $\beta=\Phi(1.645-2.4)=\Phi(-0.755)=0.225$ | Equation (5.6) |
-| Power $=1-0.225=0.775$ | Equation (5.7) |
+| $$\sigma/\sqrt n=15/6=2.5$$ | Standard error |
+| $$c=100+1.645(2.5)=104.11$$ | Equation (5.1) |
+| $$\delta\sqrt n/\sigma=6/2.5=2.4$$ | Standardised effect |
+| $$\beta=\Phi(1.645-2.4)=\Phi(-0.755)=0.225$$ | Equation (5.6) |
+| Power $$=1-0.225=0.775$$ | Equation (5.7) |
 
-Limiting cases confirm (5.7). If $\delta=0$, power equals $\Phi(-z_\alpha)=\alpha$: when there is no real effect, rejection occurs only through a Type I error. As $n\to\infty$ or $\delta\to\infty$, the argument grows without bound and power tends to 1.
+Limiting cases confirm (5.7). If $$\delta=0$$, power equals $$\Phi(-z_\alpha)=\alpha$$: when there is no real effect, rejection occurs only through a Type I error. As $$n\to\infty$$ or $$\delta\to\infty$$, the argument grows without bound and power tends to 1.
 
-> **Intuition.** Power depends on how many standard errors separate the true mean from the null mean. Larger samples shrink the standard error, larger effects widen the gap, and a smaller $\alpha$ pushes the critical value out, which lowers power. Reducing $\alpha$ and $\beta$ together requires a larger sample.
+> **Intuition.** Power depends on how many standard errors separate the true mean from the null mean. Larger samples shrink the standard error, larger effects widen the gap, and a smaller $$\alpha$$ pushes the critical value out, which lowers power. Reducing $$\alpha$$ and $$\beta$$ together requires a larger sample.
 
 ### 5.3 Sample size for a target power
 
-Let the target be $\beta$. Setting (5.6) equal to the target gives $z_\alpha-\delta\sqrt n/\sigma=-z_\beta$, and solving for $n$:
+Let the target be $$\beta$$. Setting (5.6) equal to the target gives $$z_\alpha-\delta\sqrt n/\sigma=-z_\beta$$, and solving for $$n$$:
 
 $$n=\left(\frac{(z_\alpha+z_\beta)\,\sigma}{\delta}\right)^2\qquad(5.8)$$
 
-For 80% power, $z_\beta=0.842$; with the numbers of Section 5.2, $n=\big((1.645+0.842)15/6\big)^2=38.7$, rounded up to 39. Check with (5.7) at $n=39$: $\delta\sqrt n/\sigma=6(6.245)/15=2.498$, so power is $\Phi(0.853)=0.803$.
+For 80% power, $$z_\beta=0.842$$; with the numbers of Section 5.2, $$n=\big((1.645+0.842)15/6\big)^2=38.7$$, rounded up to 39. Check with (5.7) at $$n=39$$: $$\delta\sqrt n/\sigma=6(6.245)/15=2.498$$, so power is $$\Phi(0.853)=0.803$$.
 
 ### 5.4 Two-tailed alternative
 
-For a two-tailed test, $\alpha/2$ is placed in each tail. The power becomes
+For a two-tailed test, $$\alpha/2$$ is placed in each tail. The power becomes
 
 $$\Phi\!\left(\frac{\delta\sqrt n}{\sigma}-z_{\alpha/2}\right)+\Phi\!\left(-\frac{\delta\sqrt n}{\sigma}-z_{\alpha/2}\right)\qquad(5.9)$$
 
-The second term is the chance of rejecting in the wrong direction and is usually negligible. With the numbers of Section 5.2 the power is $0.670$, lower than the one-tailed $0.775$, because $z_{0.025}=1.960$ exceeds $z_{0.05}=1.645$. The results therefore change in one respect only: a two-tailed test needs a larger sample for the same power, and the direction must be chosen before the data are seen.
+The second term is the chance of rejecting in the wrong direction and is usually negligible. With the numbers of Section 5.2 the power is $$0.670$$, lower than the one-tailed $$0.775$$, because $$z_{0.025}=1.960$$ exceeds $$z_{0.05}=1.645$$. The results therefore change in one respect only: a two-tailed test needs a larger sample for the same power, and the direction must be chosen before the data are seen.
 
-> **Remark.** The error $\beta$ is not the power. Power is $1-\beta$.
+> **Remark.** The error $$\beta$$ is not the power. Power is $$1-\beta$$.
 
 ## 6 The p-Value
 
-The p-value is the probability, calculated assuming $H_0$ is true, of obtaining a test statistic at least as extreme as the one observed. $z_{\text{obs}}$ is the observed statistic.
+The p-value is the probability, calculated assuming $$H_0$$ is true, of obtaining a test statistic at least as extreme as the one observed. $$z_{\text{obs}}$$ is the observed statistic.
 
 | Line | Justification |
 | --- | --- |
-| $p=P(Z\ge z_{\text{obs}})=1-\Phi(z_{\text{obs}})\qquad(6.1)$ | Right-tailed test |
-| $p=\Phi(z_{\text{obs}})\qquad(6.2)$ | Left-tailed test |
-| $p=2\left[1-\Phi(\lvert z_{\text{obs}}\rvert)\right]\qquad(6.3)$ | Two-tailed test; the standard normal is symmetric, so the two tails are equal |
-| $p\le\alpha\iff z_{\text{obs}}\ge z_\alpha\qquad(6.4)$ | $1-\Phi$ is strictly decreasing, so (6.1) and the critical-value rule give the same decision |
+| $$p=P(Z\ge z_{\text{obs}})=1-\Phi(z_{\text{obs}})\qquad(6.1)$$ | Right-tailed test |
+| $$p=\Phi(z_{\text{obs}})\qquad(6.2)$$ | Left-tailed test |
+| $$p=2\left[1-\Phi(\lvert z_{\text{obs}}\rvert)\right]\qquad(6.3)$$ | Two-tailed test; the standard normal is symmetric, so the two tails are equal |
+| $$p\le\alpha\iff z_{\text{obs}}\ge z_\alpha\qquad(6.4)$$ | $$1-\Phi$$ is strictly decreasing, so (6.1) and the critical-value rule give the same decision |
 
 Equation (6.4) shows that the critical-value approach and the p-value approach always agree.
 
-**Numerical check.** With $z_{\text{obs}}=2.53$ (the spending example in the Classical Parametric Tests note), $p=1-\Phi(2.53)=0.0057$ for a right-tailed test and $0.0114$ for a two-tailed test. Both are below 0.05, so $H_0$ is rejected either way. At exactly $z_{\text{obs}}=1.645$, (6.1) gives $p=0.05=\alpha$, matching the critical value.
+**Numerical check.** With $$z_{\text{obs}}=2.53$$ (the spending example in the Classical Parametric Tests note), $$p=1-\Phi(2.53)=0.0057$$ for a right-tailed test and $$0.0114$$ for a two-tailed test. Both are below 0.05, so $$H_0$$ is rejected either way. At exactly $$z_{\text{obs}}=1.645$$, (6.1) gives $$p=0.05=\alpha$$, matching the critical value.
 
-> **Intuition.** A small p-value means the observed sample would be rare if nothing had changed, and so is evidence against $H_0$.
+> **Intuition.** A small p-value means the observed sample would be rare if nothing had changed, and so is evidence against $$H_0$$.
 
-> **Remark.** The p-value is not the probability that $H_0$ is true, and a large p-value does not show that there is no effect. It shows only that the sample gives insufficient evidence against $H_0$.
+> **Remark.** The p-value is not the probability that $$H_0$$ is true, and a large p-value does not show that there is no effect. It shows only that the sample gives insufficient evidence against $$H_0$$.
 
 ## 7 Derivation of the Jarque-Bera Statistic
 
-The test checks whether skewness is 0 and kurtosis is 3. $S$ and $K$ are the sample skewness and kurtosis (Section 1.3).
+The test checks whether skewness is 0 and kurtosis is 3. $$S$$ and $$K$$ are the sample skewness and kurtosis (Section 1.3).
 
 | Line | Justification |
 | --- | --- |
-| $Z_S=\dfrac{S-0}{\sqrt{6/n}}\qquad(7.1)$ | Standardise $S$ under normality using its mean and variance (Section 1.4) |
-| $Z_K=\dfrac{K-3}{\sqrt{24/n}}\qquad(7.2)$ | Standardise $K$ in the same way |
-| $Z_S^2=\dfrac{nS^2}{6}\qquad(7.3)$ | Square (7.1) |
-| $Z_K^2=\dfrac{n(K-3)^2}{24}\qquad(7.4)$ | Square (7.2) |
-| $JB=Z_S^2+Z_K^2\qquad(7.5)$ | Both are approximately standard normal and approximately uncorrelated, so their squares add to a $\chi^2_2$ variable (Section 1.5) |
-| $JB=\dfrac{n}{6}S^2+\dfrac{n}{24}(K-3)^2\qquad(7.6)$ | Substitute (7.3) and (7.4) |
-| $JB=\dfrac n6\left(S^2+\dfrac{(K-3)^2}{4}\right)\qquad(7.7)$ | Factor $n/6$ out of (7.6); $\frac{n}{24}=\frac n6\cdot\frac14$ |
+| $$Z_S=\dfrac{S-0}{\sqrt{6/n}}\qquad(7.1)$$ | Standardise $$S$$ under normality using its mean and variance (Section 1.4) |
+| $$Z_K=\dfrac{K-3}{\sqrt{24/n}}\qquad(7.2)$$ | Standardise $$K$$ in the same way |
+| $$Z_S^2=\dfrac{nS^2}{6}\qquad(7.3)$$ | Square (7.1) |
+| $$Z_K^2=\dfrac{n(K-3)^2}{24}\qquad(7.4)$$ | Square (7.2) |
+| $$JB=Z_S^2+Z_K^2\qquad(7.5)$$ | Both are approximately standard normal and approximately uncorrelated, so their squares add to a $$\chi^2_2$$ variable (Section 1.5) |
+| $$JB=\dfrac{n}{6}S^2+\dfrac{n}{24}(K-3)^2\qquad(7.6)$$ | Substitute (7.3) and (7.4) |
+| $$JB=\dfrac n6\left(S^2+\dfrac{(K-3)^2}{4}\right)\qquad(7.7)$$ | Factor $$n/6$$ out of (7.6); $$\frac{n}{24}=\frac n6\cdot\frac14$$ |
 
-Under $H_0$, $JB\sim\chi^2_2$, so $p=e^{-JB/2}$ (Section 1.5).
+Under $$H_0$$, $$JB\sim\chi^2_2$$, so $$p=e^{-JB/2}$$ (Section 1.5).
 
-**Numerical check.** For $n=50$, $S=0.8$ and $K=4.5$: $JB=\frac{50}{6}\left(0.64+\frac{2.25}{4}\right)=8.333(1.2025)=10.02$ and $p=e^{-5.01}=0.0067$, so normality is rejected. With $S=0$ and $K=3$, (7.7) gives $JB=0$, as expected for a perfectly normal shape.
+**Numerical check.** For $$n=50$$, $$S=0.8$$ and $$K=4.5$$: $$JB=\frac{50}{6}\left(0.64+\frac{2.25}{4}\right)=8.333(1.2025)=10.02$$ and $$p=e^{-5.01}=0.0067$$, so normality is rejected. With $$S=0$$ and $$K=3$$, (7.7) gives $$JB=0$$, as expected for a perfectly normal shape.
 
-> **Intuition.** Skewness captures asymmetry and kurtosis captures heavy tails; the statistic penalises both, each measured in units of its own sampling variability. The statistic is always non-negative and grows with $n$, so large samples detect even small departures.
+> **Intuition.** Skewness captures asymmetry and kurtosis captures heavy tails; the statistic penalises both, each measured in units of its own sampling variability. The statistic is always non-negative and grows with $$n$$, so large samples detect even small departures.
 
 > **Remark.** The result is asymptotic and is unreliable in small samples. A large sample may flag harmless departures, which is why Section 4.1 advises against formal tests for samples above about 100.
 
 ## Summary
 
-A hypothesis test starts from a null hypothesis and rejects it only when the sample would be rare if the null were true. The significance level $\alpha$ is the probability of a Type I error; power is $1-\beta=\Phi(\delta\sqrt n/\sigma-z_\alpha)$, which grows with the sample size and the effect size. The p-value is a tail probability computed under the null and leads to the same decision as the critical value. Normality is checked with plots and with tests such as Jarque-Bera, $JB=\frac n6\left(S^2+\frac{(K-3)^2}4\right)\sim\chi^2_2$, and non-normal data are handled with transformations, non-parametric tests or large samples.
+A hypothesis test starts from a null hypothesis and rejects it only when the sample would be rare if the null were true. The significance level $$\alpha$$ is the probability of a Type I error; power is $$1-\beta=\Phi(\delta\sqrt n/\sigma-z_\alpha)$$, which grows with the sample size and the effect size. The p-value is a tail probability computed under the null and leads to the same decision as the critical value. Normality is checked with plots and with tests such as Jarque-Bera, $$JB=\frac n6\left(S^2+\frac{(K-3)^2}4\right)\sim\chi^2_2$$, and non-normal data are handled with transformations, non-parametric tests or large samples.

@@ -1359,7 +1359,7 @@ Since player 3’s information set contains nodes from two different histories, 
 >
 > **What kind of question this is.** A setter proposes a policy and a voter picks between it and a reversion point $$s_0$$.
 >
-> **First move.** The voter accepts $$s_1$$ iff it is no further from his bliss point than $$s_0$$: $$|s_1-\hat s_2|\le|s_0-\hat s_2|$$. This is an interval around $$\hat s_2$$. The setter takes the best point in it.
+> **First move.** The voter accepts $$s_1$$ iff it is no further from his bliss point than $$s_0$$: $$\vert s_1-\hat s_2\vert \le\vert s_0-\hat s_2\vert $$. This is an interval around $$\hat s_2$$. The setter takes the best point in it.
 >
 > **Order of the write-up.** (a) The setter wants a high policy, so she offers the top of the interval: $$2\hat s_2-s_0$$ if $$s_0\le\hat s_2$$, and $$s_0$$ otherwise. (b) The setter now wants the point of the interval closest to $$\hat s_1\le\hat s_2$$. Show the outcome for each position of $$s_0$$: it equals $$\hat s_1$$ if $$\hat s_1$$ is in the interval, and the nearest end otherwise.
 >
@@ -1367,14 +1367,14 @@ Since player 3’s information set contains nodes from two different histories, 
 
 > **How the answer is derived.**
 >
-> **Voter’s best response.** The voter compares the proposal $$s_1$$ with the status quo $$s_0$$ by the distance from her bliss point. She accepts iff $$|s_1-\hat s_2|\le|s_0-\hat s_2|$$. That is the acceptable interval, symmetric around her bliss point.  
+> **Voter’s best response.** The voter compares the proposal $$s_1$$ with the status quo $$s_0$$ by the distance from her bliss point. She accepts iff $$\vert s_1-\hat s_2\vert \le\vert s_0-\hat s_2\vert $$. That is the acceptable interval, symmetric around her bliss point.  
 > **Setter’s best response and the SPE.** Anticipating this, the setter picks, from the acceptable interval, the point nearest her own bliss point. In (a) she wants the policy as high as possible, so she takes the upper end. In (b) there are four cases, according to where her bliss point $$\hat s_1$$ lies relative to the interval; the answer is the nearest point of the interval to $$\hat s_1$$. Plotting the result against $$s_0$$ gives the piecewise graph.
 
-**Voter’s rule.** The voter accepts $$s_1$$ iff $$-(s_1-\hat s_2)^2\ge-(s_0-\hat s_2)^2$$, i.e. iff $$|s_1-\hat s_2|\le|s_0-\hat s_2|$$: any point in the interval $$\bigl[\hat s_2-|s_0-\hat s_2|,\ \hat s_2+|s_0-\hat s_2|\bigr]$$, which is symmetric about $$\hat s_2$$ and contains $$s_0$$.
+**Voter’s rule.** The voter accepts $$s_1$$ iff $$-(s_1-\hat s_2)^2\ge-(s_0-\hat s_2)^2$$, i.e. iff $$\vert s_1-\hat s_2\vert \le\vert s_0-\hat s_2\vert $$: any point in the interval $$\bigl[\hat s_2-\vert s_0-\hat s_2\vert ,\ \hat s_2+\vert s_0-\hat s_2\vert \bigr]$$, which is symmetric about $$\hat s_2$$ and contains $$s_0$$.
 
-**(a)** The setter wants the highest acceptable point, the upper end $$\hat s_2+|s_0-\hat s_2|$$:
+**(a)** The setter wants the highest acceptable point, the upper end $$\hat s_2+\vert s_0-\hat s_2\vert $$:
 
-$$s_1^\ast =\hat s_2+|s_0-\hat s_2|=\max\{s_0,\ 2\hat s_2-s_0\},\qquad s_2^\ast =s_1^\ast ,$$
+$$s_1^\ast =\hat s_2+\vert s_0-\hat s_2\vert =\max\{s_0,\ 2\hat s_2-s_0\},\qquad s_2^\ast =s_1^\ast ,$$
 
 and the voter accepts. (If $$s_0\ge\hat s_2$$ the policy stays at $$s_0$$; if $$s_0\lt \hat s_2$$ the setter pushes the policy to the mirror image of $$s_0$$ around $$\hat s_2$$, which is better for her than $$s_0$$ and leaves the voter exactly indifferent.)
 
@@ -2531,7 +2531,7 @@ $$F^1=U_1-\lambda p_1,\quad F^2=U_2-\lambda p_2,\quad F^3=I-p_1x_1-p_2x_2 .$$
 **Step 1: the Jacobian with respect to the endogenous variables $$(x_1,x_2,\lambda)$$** is the bordered Hessian
 
 $$\bar H=\begin{pmatrix}U_{11}&U_{12}&-p_1\\U_{12}&U_{22}&-p_2\\-p_1&-p_2&0\end{pmatrix},\qquad
-|\bar H|=-\bigl(U_{11}p_2^2-2U_{12}p_1p_2+U_{22}p_1^2\bigr)=:\Delta .$$
+\vert \bar H\vert =-\bigl(U_{11}p_2^2-2U_{12}p_1p_2+U_{22}p_1^2\bigr)=:\Delta .$$
 
 (Expanding along the first row: $$U_{11}(0-p_2^2)-U_{12}(0-p_1p_2)+(-p_1)(-U_{12}p_2+U_{22}p_1)$$.) The second-order sufficient condition for a maximum with two goods is $$\Delta\gt 0$$: the quadratic form $$U_{11}h_1^2+2U_{12}h_1h_2+U_{22}h_2^2$$ is negative on the tangent line $$p_1h_1+p_2h_2=0$$, and substituting $$h=(p_2,-p_1)$$ gives $$U_{11}p_2^2-2U_{12}p_1p_2+U_{22}p_1^2\lt 0$$. In particular $$\Delta\ne0$$, so the Implicit Function Theorem applies: in a neighbourhood the solution $$(x_1,x_2,\lambda)$$ is a differentiable function of $$(p_1,p_2,I)$$.
 

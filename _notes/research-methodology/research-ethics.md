@@ -29,25 +29,25 @@ Few formulas appear in this note. Each is listed with its meaning and the sectio
 
 $$\text{Relative gap}=\frac{a-b}{b}$$
 
-$a$ is the value for one group and $b$ the value for the comparison group. It expresses a difference as a fraction of the comparison value. Used in Section 3.2.
+&#8203;$$a$$ is the value for one group and $$b$$ the value for the comparison group. It expresses a difference as a fraction of the comparison value. Used in Section 3.2.
 
 ### 1.2 Benford's law
 
 $$P(d)=\log_{10}\!\left(1+\frac1d\right),\qquad d=1,2,\dots,9$$
 
-$d$ is the leading digit of a number. In many naturally occurring sets of numbers the leading digit is 1 about 30% of the time, not 11%. Used in Section 3.4.
+$$d$$ is the leading digit of a number. In many naturally occurring sets of numbers the leading digit is 1 about 30% of the time, not 11%. Used in Section 3.4.
 
 ### 1.3 Error rates of a classifier
 
 $$\text{FPR}=\frac{FP}{FP+TN},\qquad\text{FNR}=\frac{FN}{FN+TP},\qquad\text{Accuracy}=\frac{TP+TN}{TP+TN+FP+FN}$$
 
-A classifier flags each case as positive or negative. $TP$ and $TN$ are cases classified correctly as positive and negative. $FP$ is the number wrongly flagged positive and $FN$ the number wrongly flagged negative. FPR is the false-positive rate and FNR the false-negative rate. Used in Section 7.3.
+A classifier flags each case as positive or negative. $$TP$$ and $$TN$$ are cases classified correctly as positive and negative. $$FP$$ is the number wrongly flagged positive and $$FN$$ the number wrongly flagged negative. FPR is the false-positive rate and FNR the false-negative rate. Used in Section 7.3.
 
 ### 1.4 Probability of at least one false alarm
 
 $$1-(1-\alpha)^m$$
 
-$\alpha$ is the level of each test and $m$ the number of independent tests. Derived in the Analysis of Variance note, Section 2. Used in Section 4.3.
+&#8203;$$\alpha$$ is the level of each test and $$m$$ the number of independent tests. Derived in the Analysis of Variance note, Section 2. Used in Section 4.3.
 
 ## 2 Where the Rulebook Came From
 
@@ -76,8 +76,8 @@ Bertrand and Mullainathan (2004, *American Economic Review*) sent nearly 5,000 f
 
 | Line | Justification |
 | --- | --- |
-| $9.65-6.45=3.20$ percentage points | Absolute gap in callback rates |
-| $\dfrac{9.65-6.45}{6.45}=0.496$ | Relative gap, equation in Section 1.1 |
+| $$9.65-6.45=3.20$$ percentage points | Absolute gap in callback rates |
+| $$\dfrac{9.65-6.45}{6.45}=0.496$$ | Relative gap, equation in Section 1.1 |
 
 The callback rate for the first group was therefore about 50% higher than for the second.
 
@@ -102,12 +102,12 @@ Curbstoning is an interviewer filling in a respondent's answers without conducti
 
 | Line | Justification |
 | --- | --- |
-| $P(d)=\log_{10}\dfrac{d+1}d\qquad(3.1)$ | $1+\frac1d=\frac{d+1}d$ |
-| $\displaystyle\sum_{d=1}^{9}\log_{10}\frac{d+1}d=\sum_{d=1}^9\left[\log_{10}(d+1)-\log_{10}d\right]\qquad(3.2)$ | $\log(a/b)=\log a-\log b$ |
-| $\displaystyle\sum_{d=1}^9P(d)=\log_{10}10-\log_{10}1\qquad(3.3)$ | The sum in (3.2) telescopes: each term cancels the next |
-| $\displaystyle\sum_{d=1}^9P(d)=1-0=1\qquad(3.4)$ | $\log_{10}10=1$ and $\log_{10}1=0$ |
+| $$P(d)=\log_{10}\dfrac{d+1}d\qquad(3.1)$$ | $$1+\frac1d=\frac{d+1}d$$ |
+| $$\displaystyle\sum_{d=1}^{9}\log_{10}\frac{d+1}d=\sum_{d=1}^9\left[\log_{10}(d+1)-\log_{10}d\right]\qquad(3.2)$$ | $$\log(a/b)=\log a-\log b$$ |
+| $$\displaystyle\sum_{d=1}^9P(d)=\log_{10}10-\log_{10}1\qquad(3.3)$$ | The sum in (3.2) telescopes: each term cancels the next |
+| $$\displaystyle\sum_{d=1}^9P(d)=1-0=1\qquad(3.4)$$ | $$\log_{10}10=1$$ and $$\log_{10}1=0$$ |
 
-**Numerical check.** $P(1)=\log_{10}2=0.301$, $P(2)=\log_{10}1.5=0.176$ and $P(9)=\log_{10}(10/9)=0.046$. Fabricated numbers typically have too many leading digits spread evenly (each about $1/9=0.111$) or too few 1s, which is the pattern the test detects.
+**Numerical check.** $$P(1)=\log_{10}2=0.301$$, $$P(2)=\log_{10}1.5=0.176$$ and $$P(9)=\log_{10}(10/9)=0.046$$. Fabricated numbers typically have too many leading digits spread evenly (each about $$1/9=0.111$$) or too few 1s, which is the pattern the test detects.
 
 The method re-identified interviews already known to be fabricated, and also caught an interviewer who had fabricated ten complete interviews that quality control had missed. The US Bureau of Labor Statistics later proposed the same digit-pattern technique for its Consumer Expenditure Interview Survey.
 
@@ -165,10 +165,10 @@ P-hacking is arguably worse than fabrication because no single step feels dishon
 
 | Line | Justification |
 | --- | --- |
-| $P(\text{at least one}\ p<0.05\text{ among }m\text{ specifications})=1-0.95^m\qquad(4.1)$ | Equation in Section 1.4, with a true null in every specification |
-| $m=1:\ 1-0.95=0.05$ | Limiting case: one test gives the nominal 5% |
-| $m=10:\ 1-0.95^{10}=0.401$ | Ten tries give about a 40% chance of a spurious significant result |
-| $m=20:\ 1-0.95^{20}=0.642$ | Twenty tries give about a 64% chance |
+| $$P(\text{at least one}\ p<0.05\text{ among }m\text{ specifications})=1-0.95^m\qquad(4.1)$$ | Equation in Section 1.4, with a true null in every specification |
+| $$m=1:\ 1-0.95=0.05$$ | Limiting case: one test gives the nominal 5% |
+| $$m=10:\ 1-0.95^{10}=0.401$$ | Ten tries give about a 40% chance of a spurious significant result |
+| $$m=20:\ 1-0.95^{20}=0.642$$ | Twenty tries give about a 64% chance |
 
 > **Remark.** Specifications that use the same data are positively correlated, so (4.1) overstates the probability somewhat. It shows the direction and rough size of the problem. Reporting only the specification that crosses the line hides how many were tried.
 
@@ -330,4 +330,4 @@ The questions below have no single correct answer. Each solution sets out points
 
 ## Summary
 
-Research ethics grew from the Tuskegee study and the Belmont principles of respect for persons, beneficence and justice. These principles bear on design choices such as consent, deception, secondary data and the control group of a trial; on analysis choices, where testing $m$ specifications raises the chance of a spurious significant result to $1-0.95^m$; and on publication and technology choices, including authorship, disclosure of AI use and the obligations that India's DPDPA 2023 places on anyone collecting personal data. Forensic tools such as Benford's law, $P(d)=\log_{10}(1+1/d)$, and group-specific false-positive and false-negative rates detect problems that supervision and overall accuracy can hide.
+Research ethics grew from the Tuskegee study and the Belmont principles of respect for persons, beneficence and justice. These principles bear on design choices such as consent, deception, secondary data and the control group of a trial; on analysis choices, where testing $$m$$ specifications raises the chance of a spurious significant result to $$1-0.95^m$$; and on publication and technology choices, including authorship, disclosure of AI use and the obligations that India's DPDPA 2023 places on anyone collecting personal data. Forensic tools such as Benford's law, $$P(d)=\log_{10}(1+1/d)$$, and group-specific false-positive and false-negative rates detect problems that supervision and overall accuracy can hide.

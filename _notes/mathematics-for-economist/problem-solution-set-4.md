@@ -89,31 +89,31 @@ order: 9
 
 
 
-5. Prove: $\neg(p \to q) \equiv p \land \neg q$
+5. Prove: $$\neg(p \to q) \equiv p \land \neg q$$
 
-6. Prove: $p \leftrightarrow q \equiv (p \to q) \land (q \to p)$
+6. Prove: $$p \leftrightarrow q \equiv (p \to q) \land (q \to p)$$
 
-7. Prove: $(p \to q) \land (p \to r) \equiv p \to (q \land r)$
+7. Prove: $$(p \to q) \land (p \to r) \equiv p \to (q \land r)$$
 
-8. Prove: $(p \to r) \land (q \to r) \equiv (p \lor q) \to r$
+8. Prove: $$(p \to r) \land (q \to r) \equiv (p \lor q) \to r$$
 
-9. Prove: $\neg(p \leftrightarrow q) \equiv p \leftrightarrow \neg q$
+9. Prove: $$\neg(p \leftrightarrow q) \equiv p \leftrightarrow \neg q$$
 
-10. Prove: $p \lor \neg(p \land q) \equiv T$ (Tautology)
+10. Prove: $$p \lor \neg(p \land q) \equiv T$$ (Tautology)
 
-11. Prove: $p \land \neg(p \lor q) \equiv F$ (Contradiction)
+11. Prove: $$p \land \neg(p \lor q) \equiv F$$ (Contradiction)
 
-12. Prove: $(p \lor q) \land (\neg p \lor q) \equiv q$
+12. Prove: $$(p \lor q) \land (\neg p \lor q) \equiv q$$
 
-13. Prove: $(p \land q) \lor (p \land \neg q) \equiv p$
+13. Prove: $$(p \land q) \lor (p \land \neg q) \equiv p$$
 
-14. Prove: $p \lor (\neg p \land q) \equiv p \lor q$
+14. Prove: $$p \lor (\neg p \land q) \equiv p \lor q$$
 
-15. Prove: $\neg p \to (q \to p) \equiv p \lor \neg q$
+15. Prove: $$\neg p \to (q \to p) \equiv p \lor \neg q$$
 
-16. Prove: $(p \to q) \to r \equiv (\neg p \lor q) \to r$
+16. Prove: $$(p \to q) \to r \equiv (\neg p \lor q) \to r$$
 
-17. Prove: $[(p \lor q) \land \neg p] \to q$ is a tautology
+17. Prove: $$[(p \lor q) \land \neg p] \to q$$ is a tautology
 
 
 ---
@@ -124,25 +124,25 @@ order: 9
 *Simplify each expression using laws such as Idempotent, Complement, Absorption, Distributive, De Morgan's, Consensus, etc.*
 
 
-1. Simplify: $A + A \cdot B$
+1. Simplify: $$A + A \cdot B$$
 
-2. Simplify: $A \cdot (A + B)$
+2. Simplify: $$A \cdot (A + B)$$
 
-3. Simplify: $A + A' \cdot B$
+3. Simplify: $$A + A' \cdot B$$
 
-4. Simplify: $A \cdot (A' + B)$
+4. Simplify: $$A \cdot (A' + B)$$
 
-5. Simplify: $(A + B) \cdot (A + B')$
+5. Simplify: $$(A + B) \cdot (A + B')$$
 
-6. Simplify: $A \cdot B + A \cdot B' + A' \cdot B$
+6. Simplify: $$A \cdot B + A \cdot B' + A' \cdot B$$
 
-7. Simplify: $(A + B)' + (A' \cdot B)$
+7. Simplify: $$(A + B)' + (A' \cdot B)$$
 
-8. Simplify: $A \cdot B + A' \cdot C + B \cdot C$ (Consensus theorem)
+8. Simplify: $$A \cdot B + A' \cdot C + B \cdot C$$ (Consensus theorem)
 
-9. Simplify: $(A + B) \cdot (A + C) \cdot (B + C)$
+9. Simplify: $$(A + B) \cdot (A + C) \cdot (B + C)$$
 
-10. Simplify: $A' \cdot B' \cdot C + A' \cdot B \cdot C + A \cdot B' \cdot C$
+10. Simplify: $$A' \cdot B' \cdot C + A' \cdot B \cdot C + A \cdot B' \cdot C$$
 
 
 ---
@@ -399,7 +399,7 @@ $$\neg(p\to q) \equiv \neg(\neg p \lor q) \equiv \neg\neg p \land \neg q \equiv 
 *(Law 7 → De Morgan's → Double Negation)*
 
 
-**6.** $p \leftrightarrow q \equiv (p\to q)\land(q\to p)$ — definition of biconditional
+**6.** $$p \leftrightarrow q \equiv (p\to q)\land(q\to p)$$ — definition of biconditional
 
 
 **7.**
@@ -418,7 +418,7 @@ $$(p\to r)\land(q\to r) \equiv (\neg p\lor r)\land(\neg q \lor r) \equiv (\neg p
 
 
 
-**Step 1:** Let's breakdown $p \leftrightarrow q$.
+**Step 1:** Let's breakdown $$p \leftrightarrow q$$.
 
 $$\begin{aligned} p \leftrightarrow q &\equiv (p \rightarrow q) \wedge (q \rightarrow p) \\ &\equiv (\sim p \vee q)(\sim q \vee p) \\ &\equiv (\bar{p} + q)(\bar{q} + p) \\ &\equiv (\bar{p} + q)\bar{q} + (\bar{p} + q)p \\ &\equiv \bar{p}\bar{q} + q\bar{q} + \bar{p}p + pq \\ &\equiv \bar{p}\bar{q} + F + F + pq \quad &&[q\bar{q}: \text{A contradiction}] \\ &\equiv \bar{p}\bar{q} + pq \quad &&[F + A \equiv A] \end{aligned}$$
 
@@ -426,7 +426,7 @@ $$\begin{aligned} p \leftrightarrow q &\equiv (p \rightarrow q) \wedge (q \right
 
 $$\begin{aligned} \sim(p \leftrightarrow q) &\equiv \overline{(\bar{p}\bar{q} + pq)} \\ &\equiv (p + q)(\bar{p} + \bar{q}) \end{aligned}$$
 
-Let $\bar{q} \equiv s$, $q \equiv \bar{s}$:
+Let $$\bar{q} \equiv s$$, $$q \equiv \bar{s}$$:
 
 $$\begin{aligned} (p + \bar{s})(\bar{p} + s) &\equiv (s \rightarrow p)(p \rightarrow s) \quad &&[A \rightarrow B \equiv \bar{A} + B] \\ &\equiv p \leftrightarrow s \\ &\equiv p \leftrightarrow \sim q \quad &&[s \equiv \sim q] \end{aligned}$$
 
