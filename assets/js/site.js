@@ -19,20 +19,32 @@
     });
   }
 
-  var prose = document.querySelector(".prose.has-toc");
+  var prose = document.querySelector(".prose");
   if (prose) {
-    var heads = prose.querySelectorAll("h2[id], h3[id]");
-    var own = false;
-    prose.querySelectorAll("h1, h2, h3, h4, p > strong").forEach(function (h) { if (/^contents$/i.test(h.textContent.trim())) own = true; });
-    if (heads.length >= 4 && !own) {
-      var box = document.createElement("details");
-      box.className = "toc";
-      var html = "<summary>Contents</summary><ul>";
-      heads.forEach(function (h) {
-        html += '<li class="' + (h.tagName === "H3" ? "l3" : "l2") + '"><a href="#' + h.id + '">' + h.textContent + "</a></li>";
-      });
-      box.innerHTML = html + "</ul>";
-      prose.insertBefore(box, prose.firstChild);
+    /* Notes that carry their own "Contents" list: fold it into one closed box. */
+    var own = null;
+    prose.querySelectorAll("p > strong, h2, h3, h4").forEach(function (h) {
+      if (!own && /^(table of )?contents$/i.test(h.textContent.trim())) own = h.tagName === "STRONG" ? h.parentNode : h;
+    });
+    if (own && own.nextElementSibling && /^(UL|OL)$/.test(own.nextElementSibling.tagName)) {
+      var list = own.nextElementSibling, d = document.createElement("details");
+      d.className = "toc";
+      d.innerHTML = "<summary>Contents</summary>";
+      own.parentNode.insertBefore(d, own);
+      d.appendChild(list);
+      own.parentNode.removeChild(own);
+    } else if (!own && prose.classList.contains("has-toc")) {
+      var heads = prose.querySelectorAll("h2[id], h3[id]");
+      if (heads.length >= 4) {
+        var box = document.createElement("details");
+        box.className = "toc";
+        var html = "<summary>Contents</summary><ul>";
+        heads.forEach(function (h) {
+          html += '<li class="' + (h.tagName === "H3" ? "l3" : "l2") + '"><a href="#' + h.id + '">' + h.textContent + "</a></li>";
+        });
+        box.innerHTML = html + "</ul>";
+        prose.insertBefore(box, prose.firstChild);
+      }
     }
   }
 

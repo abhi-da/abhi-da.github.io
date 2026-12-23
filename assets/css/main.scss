@@ -92,9 +92,11 @@ html .no-print .back-btn:first-child { color: var(--muted); border-color: var(--
 html .no-print .back-btn:first-child:hover { background: var(--code); color: var(--fg); }
 
 /* ----- contents box (built by site.js for notes with toc: true) ----- */
-.toc { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 0.6rem 0; margin: 0 0 1.8rem; font-size: 0.92rem; }
+.toc { padding: 0.2rem 0; margin: 0 0 1.2rem; font-size: 0.92rem; }
 .toc summary { cursor: pointer; color: var(--muted); }
-.toc ul { list-style: none; padding-left: 0; margin: 0.6rem 0 0; }
+.toc ul, .toc ol { margin: 0.6rem 0 0; }
+.toc > ul { list-style: none; padding-left: 0; }
+.toc[open] { max-height: none; }
 .toc li { margin: 0.15rem 0; }
 .toc li.l3 { padding-left: 1.1rem; }
 .toc a { color: var(--soft); text-decoration: none; }
