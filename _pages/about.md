@@ -44,4 +44,5 @@ Other things I do when I'm not working:
 
 > "We're born free. All of us. Free. Some don't believe it, some try to take it away. To hell with them! Water like fire, mountains of ice... Lay your eyes on that, and you'll know what freedom is, that it's worth fighting for! Fight to live, risk it all for even a glimmer of real freedom!... Fight. Fight. Fight. FIGHT! FIGHT!!!"  
 > — **Eren Yeager, Attack on Titan**
+{: .quote}
 

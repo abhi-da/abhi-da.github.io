@@ -1,72 +1,13 @@
 ---
 layout: single
-title: "Intro to Analysis"
+title: "Ordered Sets, Euclidean Space and Metric Spaces"
 date: 2026-08-03
 subject: "Mathematics for Economists"
 toc: true
-wide: true
-order: 11
+order: 14
+part: "II. Sets, functions and the real line"
 ---
-<style>
-  /* Override theme container limits for screen view */
-  body, 
-  main, 
-  article, 
-  .container, 
-  .wrapper, 
-  .content, 
-  .post-content {
-    max-width: 100% !important;
-    width: 100% !important;
-    margin: 0 auto !important;
-  }
-  table {
-    width: 100% !important;
-    display: table !important;
-  }
 
-  .back-btn {
-    padding: 8px 16px;
-    font-size: 14px;
-    font-weight: 500;
-    border-radius: 6px;
-    cursor: pointer;
-    border: 1px solid transparent;
-    transition: background-color 0.2s ease;
-  }
-
-  .back-btn:first-child {
-    background-color: transparent;
-    color: #555;
-    border-color: #ccc;
-  }
-  .back-btn:first-child:hover {
-    background-color: #f0f0f0;
-    color: #000;
-  }
-
-  .back-btn:last-child {
-    background-color: #2563eb;
-    color: #ffffff;
-  }
-  .back-btn:last-child:hover {
-    background-color: #1d4ed8;
-  }
-
-  @media print {
-    @page {
-      margin: 0.5in;
-    }
-    .no-print {
-      display: none !important;
-    }
-  }
-</style>
-
-<div class="no-print" style="display: flex; gap: 10px; margin-bottom: 20px;">
-  <button class="back-btn" onclick="history.back()">← Back</button>
-  <button class="back-btn" onclick="window.print()">📄 Download as PDF</button>
-</div>
 ---
 
 # Before we start
@@ -257,7 +198,7 @@ $$F = \{x \in \mathbb{R} : x > 0\} \quad \text{(all positive reals)}.$$
 &#8203;$$F$$ is bounded below (e.g. by $$\alpha = 0$$), but **not bounded above** — no real
 number $$\beta$$ can satisfy $$x \le \beta$$ for every positive $$x$$, since $$\beta + 1$$ is
 always a bigger positive number. This is the kind of set where "bounded above" fails
-.
+in a very concrete, checkable way.
 
 ---
 ## 7. Definition - Supremum and Infimum
@@ -453,7 +394,9 @@ Here is every line of the proof, with the definition it's using made explicit.
 &#8203;$$x \ge \alpha_0$$ for every $$x \in B$$. That $$\alpha_0$$ is, by definition, a lower bound
 of $$B$$ — so $$\alpha_0 \in L$$. One element is enough to make $$L$$ nonempty.
  
-
+*If this failed:* if $$B$$ weren't bounded below, $$L$$ could be empty, and "sup of the
+empty set" isn't something Definition 1.8 lets you talk about — the whole argument
+would collapse at step one.
  
 ---
  
@@ -465,7 +408,7 @@ $$y \in L \iff y \le x \text{ for every } x \in B. \tag{$\ast$}$$
  
 Now fix any *one* particular $$x_0 \in B$$, and look at ($$\ast$$) from $$x_0$$'s point of
 view: every $$y \in L$$ satisfies $$y \le x_0$$. But "every element of a set is $$\le$$ some
-fixed value" is *exactly* the condition for that fixed value to be an
+fixed value" is *exactly* Definition 1.7's condition for that fixed value to be an
 **upper bound** of the set. Here the set is $$L$$, and the fixed value is $$x_0$$. So
 &#8203;$$x_0$$ is an upper bound of $$L$$. Since $$x_0 \in B$$ was arbitrary, **every** $$x \in B$$ is
 an upper bound of $$L$$.
@@ -475,7 +418,7 @@ an upper bound of $$L$$.
 **"Thus $$L$$ is bounded above."**
  
 We just found at least one upper bound of $$L$$ (any $$x \in B$$ works, and $$B \ne
-\emptyset$$), so by Definition , $$L$$ is bounded above.
+\emptyset$$), so by Definition 1.7, $$L$$ is bounded above.
  
 **"Our hypothesis about $$S$$ implies therefore that $$L$$ has a supremum in $$S$$; call it
 &#8203;$$\alpha$$."**

@@ -3,7 +3,8 @@ layout: default
 ---
 <article>
   {% if page.collection == 'notes' %}
-    <p class="crumb"><a href="{{ '/notes/' | relative_url }}">&larr; Notes</a>{% if page.subject %} &middot; {{ page.subject }}{% endif %}</p>
+    <p class="crumb"><a href="{{ '/notes/' | relative_url }}">&larr; Notes</a>{% if page.subject %} &middot; {{ page.subject }}{% endif %}{% if page.part %} &middot; {{ page.part }}{% endif %}
+      <button type="button" class="print-btn" onclick="window.print()">Print / save as PDF</button></p>
   {% endif %}
   {% if page.title %}<h1 class="title">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>{% endif %}
   {% if page.collection == 'talks' %}
@@ -18,4 +19,17 @@ layout: default
   <div class="prose{% if page.toc %} has-toc{% endif %}">
     {{ content }}
   </div>
+  {% if page.collection == 'notes' and page.subject %}
+    {% assign sib = site.notes | where_exp: "n", "n.hidden != true" | where: "subject", page.subject | sort: "order" %}
+    {% assign idx = -1 %}
+    {% for n in sib %}{% if n.url == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+    {% if idx >= 0 %}
+      {% assign pi = idx | minus: 1 %}
+      {% assign ni = idx | plus: 1 %}
+      <nav class="pager" aria-label="Neighbouring notes">
+        {% if pi >= 0 %}{% assign pn = sib[pi] %}<a class="prev" href="{{ pn.url | relative_url }}"><small>Previous</small><span>{{ pn.title | markdownify | remove: "<p>" | remove: "</p>" }}</span></a>{% else %}<span></span>{% endif %}
+        {% if ni < sib.size %}{% assign nn = sib[ni] %}<a class="next" href="{{ nn.url | relative_url }}"><small>Next</small><span>{{ nn.title | markdownify | remove: "<p>" | remove: "</p>" }}</span></a>{% endif %}
+      </nav>
+    {% endif %}
+  {% endif %}
 </article>

@@ -1,0 +1,13 @@
+# Order and short description of each notes folder on the Notes page.
+- name: "Mathematics for Economists"
+  blurb: "Logic and proof, real analysis, linear algebra, multivariable calculus and optimisation, built from the ground up."
+- name: "Macroeconomics I"
+  blurb: "Growth theory and dynamic optimisation, at the level of a first PhD course."
+- name: "Econometrics I"
+  blurb: "OLS, asymptotics, IV, GMM, GLS and panels, with proofs."
+- name: "Microeconomics I Past Years (2012-25)"
+  blurb: "Every end-semester paper with worked solutions."
+- name: "Research Methodology"
+  blurb: "Designing a study, testing hypotheses and writing it up."
+- name: "Doubts - Mathematics for Economists"
+  blurb: "Questions from the course and their answers."

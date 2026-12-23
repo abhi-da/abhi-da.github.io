@@ -4,20 +4,27 @@ title: "Notes"
 permalink: /notes/
 ---
 
-Study notes, written out in full so that every step can be followed. Open a folder to see what is inside.
+Study notes, written out in full so that every step can be followed. Open a folder to see what is inside; the notes in a folder are in reading order.
 
 <input id="note-filter" type="search" placeholder="Filter notes" aria-label="Filter notes">
 
-{% assign grouped_notes = site.notes | group_by: "subject" %}
-{% for group in grouped_notes %}
-<details class="note-card" data-subject="{{ group.name }}">
+{% assign visible = site.notes | where_exp: "n", "n.hidden != true" %}
+{% for subj in site.data.subjects %}
+{% assign items = visible | where: "subject", subj.name | sort: "order" %}
+{% if items.size > 0 %}
+<details class="note-card" data-subject="{{ subj.name }}">
   <summary>
-    <span class="folder-title">{{ group.name }}</span>
-    <span class="muted">{{ group.items.size }}</span>
+    <span class="folder-title">{{ subj.name }}</span>
+    <span class="muted">{{ items.size }}</span>
   </summary>
+  <p class="folder-blurb muted">{{ subj.blurb }}</p>
+  {% assign last_part = "" %}
   <ul>
-  {% assign sorted_items = group.items | sort: "order" %}
-  {% for post in sorted_items %}
+  {% for post in items %}
+    {% if post.part and post.part != last_part %}
+    <li class="part-label">{{ post.part }}</li>
+    {% assign last_part = post.part %}
+    {% endif %}
     {% assign mins = post.content | number_of_words | divided_by: 200 | plus: 1 %}
     <li>
       <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
@@ -26,4 +33,5 @@ Study notes, written out in full so that every step can be followed. Open a fold
   {% endfor %}
   </ul>
 </details>
+{% endif %}
 {% endfor %}

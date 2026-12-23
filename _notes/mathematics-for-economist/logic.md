@@ -4,69 +4,9 @@ title: "Introduction to Logic"
 date: 2026-07-21
 subject: "Mathematics for Economists"
 toc: true
-wide: true
 order: 2
+part: "I. Logic and proof"
 ---
-<style>
-  /* Override theme container limits for screen view */
-  body, 
-  main, 
-  article, 
-  .container, 
-  .wrapper, 
-  .content, 
-  .post-content {
-    max-width: 100% !important;
-    width: 100% !important;
-    margin: 0 auto !important;
-  }
-  table {
-    width: 100% !important;
-    display: table !important;
-  }
-
-  .back-btn {
-    padding: 8px 16px;
-    font-size: 14px;
-    font-weight: 500;
-    border-radius: 6px;
-    cursor: pointer;
-    border: 1px solid transparent;
-    transition: background-color 0.2s ease;
-  }
-
-  .back-btn:first-child {
-    background-color: transparent;
-    color: #555;
-    border-color: #ccc;
-  }
-  .back-btn:first-child:hover {
-    background-color: #f0f0f0;
-    color: #000;
-  }
-
-  .back-btn:last-child {
-    background-color: #2563eb;
-    color: #ffffff;
-  }
-  .back-btn:last-child:hover {
-    background-color: #1d4ed8;
-  }
-
-  @media print {
-    @page {
-      margin: 0.5in;
-    }
-    .no-print {
-      display: none !important;
-    }
-  }
-</style>
-
-<div class="no-print" style="display: flex; gap: 10px; margin-bottom: 20px;">
-  <button class="back-btn" onclick="history.back()">← Back</button>
-  <button class="back-btn" onclick="window.print()">📄 Download as PDF</button>
-</div>
 
 You might have seen MEMES like: ![Math Meme]({{ '/assets/images/useless_math_meme.jpg' | relative_url }})
 

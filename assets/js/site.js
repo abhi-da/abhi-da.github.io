@@ -21,6 +21,16 @@
 
   var prose = document.querySelector(".prose");
   if (prose) {
+    /* Label the blockquotes that notes use as definition, theorem and aside boxes. */
+    var kinds = { definition: "formal", theorem: "formal", lemma: "formal", proposition: "formal", corollary: "formal", result: "formal", axiom: "formal", claim: "formal",
+                  intuition: "aside", remark: "aside", example: "aside", why: "aside", note: "aside", warning: "aside",
+                  question: "question", answer: "answer" };
+    prose.querySelectorAll("blockquote").forEach(function (q) {
+      var first = q.querySelector("p > strong");
+      if (!first || first.parentNode !== q.firstElementChild) return;
+      var word = first.textContent.trim().toLowerCase().split(/[\s.:(]/)[0];
+      if (kinds[word]) q.setAttribute("data-kind", kinds[word]);
+    });
     /* Notes that carry their own "Contents" list: fold it into one closed box. */
     var own = null;
     prose.querySelectorAll("p > strong, h2, h3, h4").forEach(function (h) {
