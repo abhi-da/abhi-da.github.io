@@ -22,13 +22,23 @@ These are my lecture notes for the Mathematics for Economists course at IGIDR, w
 2. [Sets, Relations, Functions and Cardinality](/notes/mathematics-for-economist/sets-relations-functions/)
 3. [The Real Numbers, Ordered Sets and Metric Spaces](/notes/mathematics-for-economist/intro-to-analysis/)
 4. [Sequences and Series](/notes/mathematics-for-economist/sequences-and-series/)
+5. [Continuity, Compactness and Fixed Points](/notes/mathematics-for-economist/continuity-compactness/)
+
+**Part III. Linear algebra**
+
+6. [Vector Spaces and Linear Maps](/notes/mathematics-for-economist/vector-spaces/)
+7. [Matrices and Systems of Linear Equations](/notes/mathematics-for-economist/matrices-linear-systems/)
+8. [Determinants](/notes/mathematics-for-economist/determinants/)
+9. [Inner Products, Orthogonality, Gram–Schmidt, QR and Least Squares](/notes/mathematics-for-economist/orthogonality-least-squares/)
+10. [Eigenvalues, Diagonalisation and Linear Dynamics](/notes/mathematics-for-economist/eigenvalues/)
+11. [Symmetric Matrices, Quadratic Forms and the Singular Value Decomposition](/notes/mathematics-for-economist/symmetric-matrices-svd/)
 
 **Appendices**
 
 * A. [Ordinary Differential Equations and Phase Diagrams](/notes/mathematics-for-economist/basic-ode-phase-diagrams/)
 * B. [Interactive Figures](/notes/mathematics-for-economist/interactive-figures/)
 
-Continuity and compactness, linear algebra, multivariable calculus, convexity and optimisation are the next chapters.
+Multivariable calculus, convexity and optimisation are the next chapters.
 
 ## How to use the notes
 
