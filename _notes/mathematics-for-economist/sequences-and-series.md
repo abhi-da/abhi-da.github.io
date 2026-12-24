@@ -10,7 +10,7 @@ order: 15
 
 A limit is the first genuinely new idea in analysis. It is how we say "the price converges", "the capital stock approaches its steady state", "the infinite sum of discounted utilities is finite". This note builds sequences and series on the real line from the completeness property of $$\mathbb{R}$$ (the least-upper-bound property of the previous note), and ends with the equivalent forms of completeness that every later theorem uses.
 
-**Books.** Rudin, *Principles of Mathematical Analysis*, Chapters 3; Abbott, *Understanding Analysis*, Chapters 2–2 (gentlest); Tao, *Analysis I*, Chapters 5–7; Apostol, *Mathematical Analysis*, Chapter 4. For economists: de la Fuente, *Mathematical Methods and Models for Economists*, Chapter 2.
+**Books.** Rudin, *Principles of Mathematical Analysis*, Chapter 3; Abbott, *Understanding Analysis*, Chapter 2 (gentlest); Tao, *Analysis I*, Chapters 5–7; Apostol, *Mathematical Analysis*, Chapter 4. For economists: de la Fuente, *Mathematical Methods and Models for Economists*, Chapter 2.
 
 *Prerequisites: sets and functions; the least upper bound property of $$\mathbb{R}$$ (note "Ordered sets, Euclidean space and metric spaces").*
 

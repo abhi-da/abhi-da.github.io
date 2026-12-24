@@ -34,7 +34,7 @@
 
   function canvas(box, w, h) {
     var c = el("canvas", { "class": "w-canvas" });
-    var dpr = window.devicePixelRatio || 1;
+    var dpr = Math.max(3, window.devicePixelRatio || 1); // drawn large so it stays sharp when the page is wide
     c.width = w * dpr; c.height = h * dpr;
     c.style.aspectRatio = w + " / " + h;
     var ctx = c.getContext("2d");
