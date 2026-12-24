@@ -3,6 +3,7 @@ layout: single
 title: "Romer (1990)"
 date: 2026-12-06
 subject: "Macroeconomics I"
+part: "Growth models"
 toc: true
 wide: true
 order: 5

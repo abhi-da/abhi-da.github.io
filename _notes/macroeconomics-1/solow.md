@@ -3,6 +3,7 @@ layout: single
 title: "Solow Model"
 date: 2026-12-09
 subject: "Macroeconomics I"
+part: "Growth models"
 toc: true
 wide: true
 order: 2

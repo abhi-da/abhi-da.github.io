@@ -3,6 +3,7 @@ layout: single
 title: "Samuelson-Diamond Overlapping Generations Model"
 date: 2026-12-10
 subject: "Macroeconomics I"
+part: "Growth models"
 toc: true
 wide: true
 order: 4
