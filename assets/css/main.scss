@@ -43,6 +43,14 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* ----- layout ----- */
 .wrap { max-width: 700px; margin: 0 auto; padding: 1.4rem 1.25rem 3rem; }
+@media (min-width: 900px) {
+  html { font-size: 17px; }
+  .wrap { max-width: 1040px; padding: 2rem 2.5rem 4rem; }
+}
+@media (min-width: 1400px) {
+  html { font-size: 18px; }
+  .wrap { max-width: 1160px; }
+}
 main { display: block; min-height: 55vh; }
 
 /* ----- header ----- */
@@ -198,3 +206,11 @@ html .no-print .back-btn:first-child:hover { background: var(--code); color: var
 .widget .w-read { color: var(--soft); }
 @media (max-width: 520px) { .widget .w-row { grid-template-columns: 7rem 1fr 2.8rem; } }
 @media print { .widget .w-controls { display: none; } }
+
+@media (min-width: 900px) {
+  .widget { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 0.4rem 2rem; align-items: start; }
+  .widget .w-hint { grid-column: 1 / -1; max-width: none; margin: 0; }
+  .widget .w-canvas { grid-column: 1; grid-row: 2 / span 2; max-width: none; margin: 0; }
+  .widget .w-controls { grid-column: 2; grid-row: 2; max-width: none; margin: 0; }
+  .widget .w-read { grid-column: 2; grid-row: 3; max-width: none; margin: 0.6rem 0 0; }
+}

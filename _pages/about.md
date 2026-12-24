@@ -17,7 +17,7 @@ excerpt: "About me"
 <p><a href="{{ '/publications/' | relative_url }}">Research</a> &middot; <a href="{{ '/notes/' | relative_url }}">Notes</a> &middot; <a href="{{ '/cv/' | relative_url }}">CV</a></p>
 
 <p class="section-label">Latest notes</p>
-{% assign latest = site.notes | sort: "date" | reverse %}
+{% assign latest = site.notes | where_exp: "n", "n.hidden != true" | sort: "date" | reverse %}
 <div class="rows">
 {% for n in latest limit: 3 %}
   {% assign mins = n.content | number_of_words | divided_by: 200 | plus: 1 %}
