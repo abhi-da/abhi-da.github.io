@@ -1,18 +1,18 @@
 ---
 layout: single
-title: "Sequences and Series of Real Numbers"
+title: "Chapter 4. Sequences and Series"
 date: 2026-12-24
 subject: "Mathematics for Economists"
-part: "II. Sets, functions and the real line"
+part: "II. Real analysis"
 toc: true
-order: 15
+order: 6
 ---
 
-A limit is the first genuinely new idea in analysis. It is how we say "the price converges", "the capital stock approaches its steady state", "the infinite sum of discounted utilities is finite". This note builds sequences and series on the real line from the completeness property of $$\mathbb{R}$$ (the least-upper-bound property of the previous note), and ends with the equivalent forms of completeness that every later theorem uses.
+A limit is the first genuinely new idea in analysis. It is how we say "the price converges", "the capital stock approaches its steady state", "the infinite sum of discounted utilities is finite". This note builds sequences and series on the real line from the completeness property of $$\mathbb{R}$$ (the least-upper-bound property of Chapter 3), and ends with the equivalent forms of completeness that every later theorem uses.
 
 **Books.** Rudin, *Principles of Mathematical Analysis*, Chapter 3; Abbott, *Understanding Analysis*, Chapter 2 (gentlest); Tao, *Analysis I*, Chapters 5–7; Apostol, *Mathematical Analysis*, Chapter 4. For economists: de la Fuente, *Mathematical Methods and Models for Economists*, Chapter 2.
 
-*Prerequisites: sets and functions; the least upper bound property of $$\mathbb{R}$$ (note "Ordered sets, Euclidean space and metric spaces").*
+*Prerequisites: Chapter 2 (sets and functions); the least upper bound property of $$\mathbb{R}$$ (Chapter 3).*
 
 ---
 

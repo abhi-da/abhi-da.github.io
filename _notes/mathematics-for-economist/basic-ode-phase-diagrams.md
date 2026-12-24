@@ -1,11 +1,11 @@
 ---
 layout: single
-title: "Very very basic ODE and Phase Diagrams"
+title: "Appendix A. Ordinary Differential Equations and Phase Diagrams"
 date: 2026-08-06
 subject: "Mathematics for Economists"
 toc: true
-order: 60
-part: "VI. Differential equations"
+order: 80
+part: "Appendices"
 ---
 
 # Linear ODEs & Phase Diagrams 

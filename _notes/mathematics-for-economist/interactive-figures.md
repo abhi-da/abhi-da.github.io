@@ -1,11 +1,11 @@
 ---
 layout: single
-title: "Interactive Figures"
+title: "Appendix B. Interactive Figures"
 date: 2026-12-24
 subject: "Mathematics for Economists"
-part: "VII. Practice"
+part: "Appendices"
 toc: false
-order: 90
+order: 81
 scripts:
   - /assets/js/maths-widgets.js
 ---

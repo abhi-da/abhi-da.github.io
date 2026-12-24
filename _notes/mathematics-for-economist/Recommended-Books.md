@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Recommended Readings"
+title: "Course Overview and Reading List"
 date: 2026-07-28
 subject: "Mathematics for Economists"
 toc: true
@@ -9,6 +9,33 @@ part: "Start here"
 ---
 
 ---
+These are my lecture notes for the Mathematics for Economists course at IGIDR, written for first-year PhD students in economics. They start from logic and proof and build up to the real analysis, linear algebra and optimisation that graduate microeconomics, macroeconomics and econometrics use every day. Each chapter states definitions and theorems precisely, proves the main results, and ends with exercises and economic applications.
+
+## Chapters
+
+**Part I. Foundations**
+
+1. [Logic and Proof](/notes/mathematics-for-economist/logic/): statements, connectives, quantifiers, truth tables, Boolean algebra, proof techniques. [Exercises and solutions](/notes/mathematics-for-economist/problem_set_1/).
+
+**Part II. Real analysis**
+
+2. [Sets, Relations, Functions and Cardinality](/notes/mathematics-for-economist/sets-relations-functions/)
+3. [The Real Numbers, Ordered Sets and Metric Spaces](/notes/mathematics-for-economist/intro-to-analysis/)
+4. [Sequences and Series](/notes/mathematics-for-economist/sequences-and-series/)
+
+**Appendices**
+
+* A. [Ordinary Differential Equations and Phase Diagrams](/notes/mathematics-for-economist/basic-ode-phase-diagrams/)
+* B. [Interactive Figures](/notes/mathematics-for-economist/interactive-figures/)
+
+Continuity and compactness, linear algebra, multivariable calculus, convexity and optimisation are the next chapters.
+
+## How to use the notes
+
+Read a chapter with pencil and paper and try to prove each theorem before reading the proof. The proofs are written out in full because the working-out is what you need to learn. Equations are numbered within each chapter, and each note has a contents box at the top.
+
+## Reading list
+
 The following list contains books whose tone and language I personally liked. They may not suit everyone, so I recommend giving a few of them a read to find the ones you can follow easily. Every author writes from their own perspective, and needs vary from reader to reader—so be selective when choosing your textbooks.
 
 ---

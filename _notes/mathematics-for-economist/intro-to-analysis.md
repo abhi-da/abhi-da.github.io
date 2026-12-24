@@ -1,11 +1,11 @@
 ---
 layout: single
-title: "Ordered Sets, Euclidean Space and Metric Spaces"
+title: "Chapter 3. The Real Numbers, Ordered Sets and Metric Spaces"
 date: 2026-08-03
 subject: "Mathematics for Economists"
 toc: true
-order: 14
-part: "II. Sets, functions and the real line"
+order: 5
+part: "II. Real analysis"
 ---
 
 ---
