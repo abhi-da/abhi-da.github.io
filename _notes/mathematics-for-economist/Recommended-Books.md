@@ -33,12 +33,21 @@ These are my lecture notes for the Mathematics for Economists course at IGIDR, w
 10. [Eigenvalues, Diagonalisation and Linear Dynamics](/notes/mathematics-for-economist/eigenvalues/)
 11. [Symmetric Matrices, Quadratic Forms and the Singular Value Decomposition](/notes/mathematics-for-economist/symmetric-matrices-svd/)
 
+**Part IV. Multivariable calculus and convexity**
+
+12. [Differentiation in Several Variables](/notes/mathematics-for-economist/multivariable-calculus/)
+13. [Convex Sets, Convex and Concave Functions](/notes/mathematics-for-economist/convexity/)
+
+**Part V. Optimisation**
+
+14. [Constrained Optimisation: Lagrange, Kuhn–Tucker and Comparative Statics](/notes/mathematics-for-economist/optimisation/)
+
 **Appendices**
 
 * A. [Ordinary Differential Equations and Phase Diagrams](/notes/mathematics-for-economist/basic-ode-phase-diagrams/)
 * B. [Interactive Figures](/notes/mathematics-for-economist/interactive-figures/)
 
-Multivariable calculus, convexity and optimisation are the next chapters.
+Dynamic optimisation (Bellman equation, Euler equation, optimal control) and probability for econometrics are the next chapters.
 
 ## How to use the notes
 
