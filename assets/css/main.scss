@@ -186,3 +186,15 @@ html .no-print .back-btn:first-child:hover { background: var(--code); color: var
   .wrap { max-width: none; padding: 0; }
   body { background: #fff; color: #000; }
 }
+
+/* Interactive figures in the maths notes */
+.widget { margin: 1.2rem 0 2rem; padding: 0.9rem 1rem 1rem; border: 1px solid var(--line); border-radius: 6px; }
+.widget .w-canvas { width: 100%; height: auto; max-width: 560px; display: block; margin: 0 auto 0.6rem; background: var(--bg); }
+.widget .w-controls { display: grid; gap: 0.3rem; max-width: 560px; margin: 0 auto; }
+.widget .w-row { display: grid; grid-template-columns: 9.5rem 1fr 3.2rem; gap: 0.6rem; align-items: center; font-size: 0.85rem; color: var(--soft); }
+.widget .w-val { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.widget input[type=range] { width: 100%; accent-color: var(--accent); }
+.widget .w-hint, .widget .w-read { font-size: 0.85rem; color: var(--muted); max-width: 560px; margin: 0.4rem auto; }
+.widget .w-read { color: var(--soft); }
+@media (max-width: 520px) { .widget .w-row { grid-template-columns: 7rem 1fr 2.8rem; } }
+@media print { .widget .w-controls { display: none; } }
