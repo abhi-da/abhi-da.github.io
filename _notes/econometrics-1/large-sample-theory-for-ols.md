@@ -3,6 +3,7 @@ layout: single
 title: "Note 2 Large Sample Theory for OLS"
 date: 2026-12-06
 subject: "Econometrics I"
+part: "Linear models, IV, GMM and panels"
 toc: true
 wide: true
 order: 2

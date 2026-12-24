@@ -3,6 +3,7 @@ layout: single
 title: "Note 1 OLS Algebra and Finite Sample Theory"
 date: 2026-12-06
 subject: "Econometrics I"
+part: "Linear models, IV, GMM and panels"
 toc: true
 wide: true
 order: 1
