@@ -26,8 +26,6 @@ excerpt: "Abhijeet Mishra, PhD student in economics at IGIDR, Mumbai"
 
 I am a PhD student at IGIDR, Mumbai (2023 batch). My work is in game theory and network economics: how networks form, how people compete and contribute to public goods when they are linked to each other, and how beliefs move through a network. I did my MA and MPhil in economics at the Centre for Economic Studies and Planning, JNU.
 
-I like theory, and I like the working-out more than the answer. Most of my time goes into setting up a model and changing one assumption at a time to see what breaks.
-
 <p class="home-research"><b>Research interests:</b> game theory, network economics, contest theory, public goods, industrial organisation.</p>
 
 <h2>Working paper</h2>
@@ -70,13 +68,23 @@ I like theory, and I like the working-out more than the answer. Most of my time 
 {% endfor %}
 </div>
 
-<h2>Outside research</h2>
+<h2>Approach to research</h2>
 
-I read a bit of philosophy, mostly Camus. I like Linux and small electronics (soldering, trying new distros, gadgets I don't need), the gym and badminton, and anime: *Death Note*, *Vinland Saga*, and *Attack on Titan* most of all.
+I do not think human behaviour can be predicted with any precision, and I am wary of models that claim to do it. I treat a model as a way to understand why a mechanism works, not to forecast what people will do. The part of the work I value most is the working-out: setting up a problem, changing one assumption at a time, and following it until the result is clean and the logic can be checked.
 
-> "We're born free. All of us. Free. Some don't believe it, some try to take it away. To hell with them! Water like fire, mountains of ice... Lay your eyes on that, and you'll know what freedom is, that it's worth fighting for! Fight to live, risk it all for even a glimmer of real freedom!... Fight. Fight. Fight. FIGHT! FIGHT!!!"  
-> — **Eren Yeager, Attack on Titan**
-{: .quote}
+<h2>Beyond research</h2>
+
+<ul class="home-interests">
+  <li><b>Philosophy:</b> mostly Camus.</li>
+  <li><b>Technology and Linux:</b> small electronics and soldering, building and tuning my own PC, trying new Linux distributions.</li>
+  <li><b>Fitness:</b> gym, bodyweight training and badminton.</li>
+  <li><b>Anime:</b> <i>Death Note</i>, <i>Vinland Saga</i> and <i>Attack on Titan</i>.</li>
+</ul>
+
+<blockquote class="quote">
+  &ldquo;Fight to live, risk it all for even a glimmer of real freedom!&rdquo;
+  <footer>Eren Yeager, <i>Attack on Titan</i></footer>
+</blockquote>
 
 </div>
 </div>

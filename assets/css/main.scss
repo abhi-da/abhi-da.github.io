@@ -227,3 +227,8 @@ html .no-print .back-btn:first-child:hover { background: var(--code); color: var
   .widget .w-controls { grid-column: 2; grid-row: 2; max-width: none; margin: 0; }
   .widget .w-read { grid-column: 2; grid-row: 3; max-width: none; margin: 0.6rem 0 0; }
 }
+
+.home-interests { margin: 0 0 1rem; padding-left: 1.2rem; }
+.home-interests li { padding: 0.1rem 0; }
+.home-main blockquote.quote { margin: 1.4rem 0 0; padding: 0.2rem 0 0.2rem 1rem; border-left: 2px solid var(--line); background: none; font-style: italic; color: var(--soft); }
+.home-main blockquote.quote footer { font-style: normal; font-size: 0.85rem; color: var(--muted); margin-top: 0.25rem; }
